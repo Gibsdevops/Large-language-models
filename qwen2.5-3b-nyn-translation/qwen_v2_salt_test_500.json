@@ -1,0 +1,2502 @@
+[
+  {
+    "en": "The maize leaf is yellow however its colour tends to brown at the base.",
+    "ref": "Eibabi ry'ekicoori ni rya kinekye kwonka erangi neehinduka kitaka aha ntangiro y'eibabi",
+    "pred": "Amababi g'ebicoori gari omukiniga kwonka gari kugumira omu mukono."
+  },
+  {
+    "en": "The maize leaves have been eaten by caterpillars.",
+    "ref": "Amababi g'ebicoori gariirwe kanyogombwa",
+    "pred": "Amababi g'ebicoori gakarwara enzigye."
+  },
+  {
+    "en": "Ceremonies are part of life.",
+    "ref": "Emikoro nikimwe aha bi abantu barikukira kukora.",
+    "pred": "Ebijaguzo nibimwe aha magara g'omuntu."
+  },
+  {
+    "en": "How was the comedy show?",
+    "ref": "Omuzaano ogurikushetsya gushushire ki?",
+    "pred": "Omushomo gw'okushemeza gukaba gurikwingana ki?"
+  },
+  {
+    "en": "Cholera is a disease caused by poor sanitation.",
+    "ref": "Endwara ya y'ekiirukano neeretwa oburofa.",
+    "pred": "Oburwaire bwa kora, n'oburwaire oburikuruga omu buhoro."
+  },
+  {
+    "en": "Early pregnancies have led to increased dropout rates of girl children.",
+    "ref": "Abaishiki okutwara enda bakiri bato kureetaire omuhendo gw'abaishiki abarikuruga omu mashomero kwenyongyera.",
+    "pred": "Okutwara enda bakiri bato, kireesireho okwehayo kw'abaishiki omu mashomero."
+  },
+  {
+    "en": "Bail applications will be heard by the court on Friday.",
+    "ref": "Abashabire okwemerererwa nibaija kuhurirwa orwakataano.",
+    "pred": "Okushaba okw'okwemerera omu kooti nikwija kuhurirwa orwakataano."
+  },
+  {
+    "en": "Many people never recover the expenses of the trial.",
+    "ref": "Baingi tibarikugaruka kutunga esente ezi bakoreise omu kuhurirwa kw'omushango.",
+    "pred": "Abantu baingi tibarikugaruka kugarura esente z'okuhurira omushango."
+  },
+  {
+    "en": "Everyone was worried about the auditing process.",
+    "ref": "Buri omwe akaba ayerarikiriire aha muringo gw’okubaramu ebitabo.",
+    "pred": "Buri omwe akaba aine obwoba aha kubara ebitabo."
+  },
+  {
+    "en": "Factories with more than ten employees are thinking of laying off workers.",
+    "ref": "Amakorero againe abakozi abarikuhingura ahari ikumi, nibateekateeka okushara aha bakozi baabo.",
+    "pred": "Amakorero againe abakozi barikuhingura ikumi, gaine eki barikuteekateeka kubinga abakozi."
+  },
+  {
+    "en": "It is illegal for an employee to work without taking leave.",
+    "ref": "Ebiragiro tibirikwikiriza omukozi kukora atarikutunga ekihuumuro.",
+    "pred": "N'ekihagaro omukozi kukora atarikushaaba."
+  },
+  {
+    "en": "Farmers should be subsidized in order to increase their profits.",
+    "ref": "Abahingi bashemereire kugura eby'okukozesa aha beeyi y'ahansi kugira ngu amagoba geyongyere.",
+    "pred": "Abahingi bashemereire kubangirwa okubaasa kwongyera amagoba gaabo."
+  },
+  {
+    "en": "Animals are greatly affected by diseases.",
+    "ref": "Endwara nizinyangaraza munonga amatungo.",
+    "pred": "Enyamaishwa nizirarugwamu endwara."
+  },
+  {
+    "en": "The agricultural sector should be improved.",
+    "ref": "Ebyobuhingi n'oburiisa bishemereire kwongyerwamu amaani.",
+    "pred": "Eby'obuhingi n'oburiisa bishemereire kwongyezibwa."
+  },
+  {
+    "en": "We should always learn from our past mistakes.",
+    "ref": "Tushemereire kwegyera aha nshobi ezi twakozire kare.",
+    "pred": "Tushemereire kwegyendesereza okubonabona kw'ebizibu byaitu ebyahwire."
+  },
+  {
+    "en": "Oil companies need to observe proper means of waste disposal.",
+    "ref": "Kampuni z'amajuta zishemereire kuronda oburyo bw'okunaga ebitokoozi",
+    "pred": "Kampuni z'amajuta nizetenga kukuratira oburyo burungi bw'okucwisa ebikwato."
+  },
+  {
+    "en": "Every after an election, candidates results are announced.",
+    "ref": "Ahanyima y'akaruuru koona akarikuteerwa, ebyarugamu biine kurangirirwa.",
+    "pred": "Buri kiro kuteera akaruuru, ebirugire omu karuuru nibarangirirwa."
+  },
+  {
+    "en": "Here are the political aspirants from the different parts of the country.",
+    "ref": "Aba nibo besimbireho omu by'obutegyeki kuruga omu bicweka byeihanga ebitari bimwe.",
+    "pred": "Aha nshonga egi, nibo barikwenda kutunga obutegyeki kuruga omu bicweka by'eihanga ebitari bimwe."
+  },
+  {
+    "en": "Candidates have received guidelines for their final examinations.",
+    "ref": "Abarikweteekateekyera ebigyezo by'ahamuheru, baheirwe ebiragiro by'okukuratira.",
+    "pred": "Abeegi batungire ebiragiro by'ebigyezo byabo by'ahamuheru."
+  },
+  {
+    "en": "The team displayed good football skills in the tournament.",
+    "ref": "Tiimu ekooreka emyoga mirungi y''omumuzaano gw'omupiira omu mpaka ezabaireho.",
+    "pred": "Tiimu ekoreka emyoga mingi y'omupiira omu mpaka."
+  },
+  {
+    "en": "The pandemic would have run out of control but we managed to coerce it",
+    "ref": "Oburwaire bukaba nibuza kujanjaara munonga, kwonka tukabuzibira.",
+    "pred": "Endwara ruranda nsi ekaba neeza kushanga oburemeezi kwonka tukakora kugira ngu tukakora."
+  },
+  {
+    "en": "They should allow children to express their thoughts and ideas.",
+    "ref": "Bashemereire kwikiriza abaana okuhayo ebiteiso byabo.",
+    "pred": "Bashemereire kwikiriza abaana kugamba ebi barikuteekateeka."
+  },
+  {
+    "en": "How long do rape case court hearings take?",
+    "ref": "Omushango gw'okuhamba nigutwara bwireki gutakahuriirwe?",
+    "pred": "Okuhurira omushango gw'okutoroboza omu kooti nikutwara bwire ki?"
+  },
+  {
+    "en": "Ensuring security in the village is important.",
+    "ref": "Okureeba ngu hariho ebyokwerinda omukyaro n'ekyomugasho",
+    "pred": "Okureeba ngu hariho eby'okwerinda omu kyaro, n'eky'omugasho."
+  },
+  {
+    "en": "The farmers' register helps chiefs to know which people engage in agriculture.",
+    "ref": "Ekitabo ky'abahingi nikihwera abakuru okumanya abantu abejumbire omuby'obuhingi.",
+    "pred": "Ekihandiiko ky'abahingi nikihwera abeebembezi kumanya abantu abarikwejumba omu buhingi n'oburiisa."
+  },
+  {
+    "en": "An outfield player can make any number of mistakes in a game and get away with it.",
+    "ref": "Omuteezi w'omupiira kuruga aheeru naabaasa kukora enshobi nyingi omu muzaano arugiramu aho.",
+    "pred": "Omwana w'omupiira arikugyenda aheeru naabaasa kuba arikuteeba omushobi gwona kandi tarikufubirwa."
+  },
+  {
+    "en": "Poor pay leads to crime.",
+    "ref": "Okushashurwa kubi nikureetera abantu kukora ebihagaro.",
+    "pred": "Emishaara mibi neereeta ebihagaro."
+  },
+  {
+    "en": "A marathon is a long-distance race.",
+    "ref": "Marasoni nikimanyisa okwiruka orugyendo ruraingwa.",
+    "pred": "Omumpaka gw'okwiruka ogw'ahanguuto ni okwiruka okw'ahanguuto."
+  },
+  {
+    "en": "Avoid contact with disease-infected people to prevent the spread of certain diseases.",
+    "ref": "Yetantare kuhikaana n'abantu abaine endwara okubaasa kuzibira okujanjaara kw'endwara ezimwe.",
+    "pred": "Oyetantare okukwatanisa n'abantu abarwaire, okubaasa kuzibira okujanjaara kw'endwara ezimwe."
+  },
+  {
+    "en": "The American embassy is appreciated for its contribution towards the health of Ugandans",
+    "ref": "Ekitebe kikuru kya America omu Uganda nikisiimwa ahabw'obuhwezi obu kirikuhayo ahabw'amagara g'abanya Uganda.",
+    "pred": "Eikorero rya Amerika rikasiimwa ahabw'obuhwezi obu rikahayo aha magara g'abanya Uganda."
+  },
+  {
+    "en": "There are some concerning issues with our law system",
+    "ref": "Hariho ebintu ebitashoborokire, omu nkora yaitu y'ebiragiro",
+    "pred": "Hariho ebintu ebimwe ebirikwetenga okureebererwa omu kuteeka ebiragiro."
+  },
+  {
+    "en": "New cities are being created in the country to improve on service delivery.",
+    "ref": "Endembo ensya ziriyo nizitandikwaho omwihanga, okutunguura omutindo gw'empereza.",
+    "pred": "Endembo nsya zirikugyenda omu ihanga, okubaasa kutunguura obuheereza."
+  },
+  {
+    "en": "People will not be allowed to get half of their savings until they retire.",
+    "ref": "Abantu tibarikwija kuheebwa ekicweka ky'esente zaabo ezibiikirwe , kuhisya obu barahuumuzibwe.",
+    "pred": "Abantu tibarikwikirizibwa kutunga obucweeka bwa bwa bwa butoosha bwabo kuhisya aha bw'okuhuumurira."
+  },
+  {
+    "en": "The police are looking into kidnapping reports that are happening around Kampala.",
+    "ref": "Aba poriisi bariyo nibacondooza ripooti y'okubuzaho abantu omu bicweka bya Kampala.",
+    "pred": "Poriisi eriyo neecondooza aha nshonga z'okubuzaho ezirikuba ziri omuri Kampala."
+  },
+  {
+    "en": "People do not know what they want.",
+    "ref": "Abantu tibarikumanya ekibarikwenda.",
+    "pred": "Abantu tibarikumanya eki barikwenda."
+  },
+  {
+    "en": "District councillors are poorly paid which affects service delivery",
+    "ref": "Ba kansara aha Disiturikiti nibashashurwa kubi, ekirikutamba eikono enkora y'okuhisya obuheereza aha bantu.",
+    "pred": "Ba kansara ba disiturikiti, nibashashurwa kubi, ekirikuteganisa obuheereza."
+  },
+  {
+    "en": "Doctors need to sleep in staff houses to have immediate access to patients",
+    "ref": "Abashaho nibetenga kuraara omu nju ezaheirwe abashaho, kugira ngu babaase kuhika aha barwaire juba nk'okukirikwetengwa.",
+    "pred": "Abashaho bashemereire kubyama omu maka gaabo, kugira ngu bagyendereire kuhika aha barwaire."
+  },
+  {
+    "en": "Local revenue should be tracked and monitored to fight embezzlement of funds",
+    "ref": "Esente z'eihanga zishemereire kukuratirwa kandi bakazireebuuza kugira ngu ziremwe kukozesibwa kubi.",
+    "pred": "Esente z'omu byaro, zishemereire kubamanyisibwa kugira ngu tuziboneire."
+  },
+  {
+    "en": "God is great.",
+    "ref": "Ruhanga n'owamaani.",
+    "pred": "Ruhanga ni mukuru."
+  },
+  {
+    "en": "The high influx of refugees is likely to encourage the spread of the disease.",
+    "ref": "Okweyongyera kw'empungi ezirikwija omu ihanga, nikubaasa kujanjaza endwara.",
+    "pred": "Okuhinduka kw'empungi n'okutuma nizireeta okujanjaara kw'endwara."
+  },
+  {
+    "en": "They need to guide the community about the benefits they will receive.",
+    "ref": "Baine kuhwera abantu, okumanya emigasho eibarikwiija kutunga.",
+    "pred": "Nibetenga kuhabura abantu ebirikukwata aha mugasho ogu barikwija kutunga."
+  },
+  {
+    "en": "Loss of merchandise interrupts business operations.",
+    "ref": "Okuferwa ebintu, nikurabanisamu emirimo ya bizinesi.",
+    "pred": "Okubura ebintu omu bizinesi nikibinga emirimo ya bizinesi."
+  },
+  {
+    "en": "Elections usually end in violence.",
+    "ref": "Akaruuru, buriijo nikahwera omubwimukiriro.",
+    "pred": "Oburuuru buriijo nibuhendera omu bwimukiriro."
+  },
+  {
+    "en": "Married people should resolve their disagreements.",
+    "ref": "Abantu abari omubushwere , bashemereire kutereeza eshonga zaabo.",
+    "pred": "Abashwerine bashemereire kumaraho obutaikirizana bwabo."
+  },
+  {
+    "en": "She sacrificed her goat to the ancestors.",
+    "ref": "Embuzi ye, akagihongyera baishenkuru.",
+    "pred": "Akahayo embuzi ye aha bafuuzi."
+  },
+  {
+    "en": "Developmental ideas lead to economic growth.",
+    "ref": "Ebiteiso by'entunguuka nibyongyera entaasya.",
+    "pred": "Ebiteekateeko ebirikukurira entunguuka nibireeta entunguuka omubyentaasya."
+  },
+  {
+    "en": "Land must be legally registered in the names of the rightful owner.",
+    "ref": "Eitaka rishemereire kuhandikisibwa omu biragiro kandi omu maziina ga mukama waryo.",
+    "pred": "Eitaka rishemereire kwehandikisa omu biragiro, omu maziina g'omukama owahikire."
+  },
+  {
+    "en": "The army should not get involved in politics and politicking.",
+    "ref": "Amahe tigashemereire kwejumba omuby'obutegyeki.",
+    "pred": "Amahe tigashemereire kwejumba omu by'obutegyeki n'okwesharinga."
+  },
+  {
+    "en": "All complaints regarding ambulance services should be forwarded to the district officials.",
+    "ref": "Okwetomboitwa kwona okurikukwata aha motoka za ambyurensi kwiine kutwarwa ahabakungu ba Disiturikiti.",
+    "pred": "Ebirikwetomboitwa aha buheereza bw'ebirikworeka abarwaire, bishemereire kuhitsya abakuru ba disiturikiti."
+  },
+  {
+    "en": "The rate of maternal mortality is increasing.",
+    "ref": "Omuhendo gw'abakazi abarikufa nibazaara, gweyongyeire.",
+    "pred": "Omuhendo gw'abakazi abarikufa nibweyongyera."
+  },
+  {
+    "en": "Both kingdoms and chiefdoms still exist.",
+    "ref": "Obukama bubiri bwona bukiriho.",
+    "pred": "Obugabe n'obw'obugabe bw'obugabe n'obw'obw'obw'obw'obw'obw'obw'obw'obw'obw'obw'obw'obw'obw'obw'ob"
+  },
+  {
+    "en": "The clergy need to engage in business activities to improve their welfare.",
+    "ref": "Abaahure baine kwejumba omu mirimo y'ebyobushuubuzi babaase kutunguura entuura yaabo.",
+    "pred": "Abanyamurwa bashemereire kwejumba omu mirimo y'eby'obushubuzi, okwongyera aha ntuura yaabo."
+  },
+  {
+    "en": "The woman introduced her man to her parents.",
+    "ref": "Omukazi akanjura omushaija we omu bazaire be.",
+    "pred": "Omukazi akashaba omushaija we abazaire be."
+  },
+  {
+    "en": "There will be scholarship programs for those who will excel.",
+    "ref": "Nihaza kubaho enteekateeka z'okwegyera busha ahari abo , abarikukora kurungi.",
+    "pred": "Nihaza kubaho enteekateeka y'okushomera busha abo abarikukora gye."
+  },
+  {
+    "en": "It is important to preserve and conserve nature and wildlife.",
+    "ref": "N'eky'omugasho, okurinda eby'obuhangwa n'enyamaishwa.",
+    "pred": "Nikirungi okurinda n'okurinda eby'obuhangwa n'obuhangwa bw'enyamaishwa."
+  },
+  {
+    "en": "The officer has been placed on administrative leave.",
+    "ref": "Ofiisa, aheirwe ekihuumuro ahamurimo gw'obwebembezi.",
+    "pred": "Ofiisa ahaigurire aha kihuumuro ky'okukora."
+  },
+  {
+    "en": "The scholastic materials will be supplied to four schools in the northern region.",
+    "ref": "Ebintu by'okukozesa omumashomer , nibiija kugabwa omumashomero ana, agarikushangwa omukicweeka kyamatemba ga Uganda.",
+    "pred": "Eby'okukozesa omu mashomero nibiija kuheebwa amashomero abiri omu kicweka ky'amatemba ga Uganda."
+  },
+  {
+    "en": "Refugees do not have enough food to sustain their lives.",
+    "ref": "Abantu empungi, tibaine by'okurya ebirikumara kubabaisaho.",
+    "pred": "Empungi tizirikumara eby'okurya by'okubaisaho amagara gaabo."
+  },
+  {
+    "en": "The schools should provide pupils with something to eat.",
+    "ref": "Amashomero gashemereire kuheereza abeegi ekyokurya.",
+    "pred": "Amashomero gashemereire kuheereza abeegi eki barikubaasa kurya."
+  },
+  {
+    "en": "The government will increase power generation from Karuma dam.",
+    "ref": "Gavumenti neija kwongyera ahabwingi bw'amashanyarazi, kuruga aha daamu ya Karuma.",
+    "pred": "Gavumenti neija kwongyera aha kushohoza amashanyarazi kuruga omu damu ya Karuma."
+  },
+  {
+    "en": "The taxi park is very conducive for carrying out business activities.",
+    "ref": "Taxi paaka eboneire kukoreramu emirimo ya bizinesi.",
+    "pred": "Taxi paaka neekora gye emirimo y'eby'obushubuzi."
+  },
+  {
+    "en": "Wildlife brings in foreign income.",
+    "ref": "Enyamaishwa, nizireeta entasya omwihanga.",
+    "pred": "Enyamaishwa nizireeta esente ez'omu mahanga agandi."
+  },
+  {
+    "en": "There is access to banks, hospitals and markets.",
+    "ref": "Hariyo za banka, amarwariro, n'obutare.",
+    "pred": "Hariho obuheereza aha banka, eirwariro hamwe n'obutare."
+  },
+  {
+    "en": "He urged the community to continue supporting the boys till they finish their studies.",
+    "ref": "Akashaba abantu, okuguma barikuhweera aboojo ,kuhisya obubareije kumarayo emishomo yaabo.",
+    "pred": "Akashaba abantu okugumizamu nibashagika abaana kuhisya aha bigyezo byabo."
+  },
+  {
+    "en": "The land is one of the biggest assets our grandfather left us with.",
+    "ref": "Eitaka nikyo kyobugaiga ekirikukirayo obukuru, eki shwenkuru yatusigiire.",
+    "pred": "Eitaka n'ekintu kimwe aha bintu ebirikukirayo kuba ebirungi ebi taata taitu akatugire."
+  },
+  {
+    "en": "The police disciplinary committee settled this dispute.",
+    "ref": "Akakiiko ka poriisi akarikukwatisa emicwe, kakakora aharubanja rwe.",
+    "pred": "Akakiiko k'okukora ebiragiro omu pooriisi, kakakora aha nshonga egi."
+  },
+  {
+    "en": "What does the crime intelligence officer have to do?",
+    "ref": "Ofiisa orikubuuririza ahamishango naakora ki?",
+    "pred": "Ofiisa w'ebyokubuririza aha bihagaro, naakora ki?"
+  },
+  {
+    "en": "How deep is lake victoria?",
+    "ref": "Oburengwa bw'enyanja Nalubaale, nibwingana ki?",
+    "pred": "Enyanja Nalubaale nyingi ki?"
+  },
+  {
+    "en": "They discussed the challenges students face in school.",
+    "ref": "Bakahanuura aha buremeezi obu abeegi barikushanga.",
+    "pred": "Bakaganiira aha bizibu ebi abeegi barikubugana omu mashomero."
+  },
+  {
+    "en": "The ferry makes three trips in a day.",
+    "ref": "Ekitashaaya nikigyenda emirundi eshatu burizooba.",
+    "pred": "Ekitashaayi nikikorera emirundi eshatu omu eizooba."
+  },
+  {
+    "en": "The number of people who want to buy determines how much should be supplied.",
+    "ref": "Omuhendo gw'abantu abarikugura, nigwo gurikworeka ebishemereire kukorwa.",
+    "pred": "Omuhendo gw'abantu abarikwenda kugura, nigwo gurikwenda kugigurwa."
+  },
+  {
+    "en": "The refugees thanked God for sending donors to help them.",
+    "ref": "Empungi zikasiima Ruhanga, ahabw'okwohereza ab'okubahwera.",
+    "pred": "Empungi zikasiima Ruhanga ahabw'okutwara abarikubagabira."
+  },
+  {
+    "en": "Candidate classes will report at the beginning of June.",
+    "ref": "Abeegi abari omu bibiina ebyakamaririzo nibaija kuza aha mashomero, aha ntandikwa y'okwa mukaaga.",
+    "pred": "Abaana abarikwija kuteera akaruuru, nibaza kugaruka omu kiro kwa mushanju."
+  },
+  {
+    "en": "The public was furious that some people didn't want to return the money.",
+    "ref": "Abantu bakagira ekiniga ngu abamwe bakaba batarikwenda kugarura esente.",
+    "pred": "Abantu bakaba batarikwenda kugira ngu abantu abamwe tibarikwenda kugarura sente."
+  },
+  {
+    "en": "The people of the community should receive essentials as promised by the government.",
+    "ref": "Abantu b'omukyaro bashemereire kutunga ebirikwetengwa nk'oku Gavumenti yaraganiise.",
+    "pred": "Abantu b'omukyanga bashemereire kutunga ebintu ebirikwetengwa kurugiirira aha gavumenti."
+  },
+  {
+    "en": "The defendant's lawyers stated that they want to see justice served.",
+    "ref": "Ba puriida ba kihababirwa, bakagira ngu nibenda kureeba oburinganiza omu mushango.",
+    "pred": "Ba puriida ba kihababirwa bakagira ngu nibenda kureeba ngu oburingaaniza bwahikire."
+  },
+  {
+    "en": "People are grateful for food support from the government.",
+    "ref": "Abantu nibasiima obuhwezi bw'eby'okurya kuruga omu gavumenti.",
+    "pred": "Abantu nibasiima obuhwezi bw'eby'okurya kuruga omu Gavumenti."
+  },
+  {
+    "en": "People have blessed the organisation for this great endeavour towards them.",
+    "ref": "Abantu bashabiire ekigombe emigisha ahabw'omurimo muhango ogu babakoreire.",
+    "pred": "Abantu b'akasiima ekitongore ahabw'omurimo ogw'amaani ogu kirikubangira."
+  },
+  {
+    "en": "The district task force has conflicts with the West Nile press association.",
+    "ref": "Akakiiko akateirweho, kaine obutaikirizana n'ekibiina ky'abanyamakuru omu West Nile.",
+    "pred": "Akakiiko ka disiturikiti, kaine entongane n'ekitongore ky'amahurire ekya West Nile."
+  },
+  {
+    "en": "With the media, you can reach very many people ago.",
+    "ref": "Orikwejunisa amakuru noobaasa kuhika aha bantu baingi.",
+    "pred": "N'abanyamakuru, noobaasa kuhika aha bantu baingi."
+  },
+  {
+    "en": "Religious leaders should be obedient and disciplined.",
+    "ref": "Abebembezi b'ediini bashemereire kworoba n'okugira engyesho nungi.",
+    "pred": "Abeebembezi b'ediini bashemereire kugira ekitiinisa kandi baine kugira eby'obwengye."
+  },
+  {
+    "en": "It is good to express gratitude.",
+    "ref": "Nikirungi, okworeka amashemererwa.",
+    "pred": "Nikirungi okugamba okukusiima."
+  },
+  {
+    "en": "Once you do something inappropriate, please apologise.",
+    "ref": "Ku orikukora ekintu ekitashemeire, oine kushaba okusaasirwa.",
+    "pred": "Ku orikukora ekintu ekitarikushushana, gyezaho okushaba okusaasirwa."
+  },
+  {
+    "en": "Every patient will have one attendant strictly.",
+    "ref": "Buri murwaire weena, naikirizibwa kugira omujanjaabi omwe.",
+    "pred": "Buri murwaire naija kugira omuntu omwe omu kureeberera."
+  },
+  {
+    "en": "What are some of the measures put in place to control coronavirus?",
+    "ref": "Ni bintu ki ebitairweho kubaasa kuzibira endwara ya korona kujanjaara?",
+    "pred": "Ni bintu ki ebirikuteebwaho okuzibira korona?"
+  },
+  {
+    "en": "Registered vendors are complaining about poor hygiene in the market.",
+    "ref": "Abarikuguza ebintu omu katare abayehandiikise nibetomboitwa ahabw'oburofa oburi omu katare.",
+    "pred": "Abashubuzi abari kihandiikirwe, nibetomboitwa ahabw'obutwazi omukatare."
+  },
+  {
+    "en": "Do we have any confirmed case today?",
+    "ref": "Twatungayo omurwaire weena erizooba?",
+    "pred": "Turiho omurwaire w'omushwija gw'oburwaire oburikumanywa hati?"
+  },
+  {
+    "en": "Coronavirus is spreading rapidly.",
+    "ref": "Endwara ya Korona eriyo neejanjaara ahonaaho.",
+    "pred": "Korona eriyo neeyongyera juba."
+  },
+  {
+    "en": "What is corruption?",
+    "ref": "Obushumankuzi n'enki?",
+    "pred": "Obushumankuzi nibuuha?"
+  },
+  {
+    "en": "The professor criticized his academic paper.",
+    "ref": "Purofeesa akashwijuma orupapura rwe rw'obwegyese.",
+    "pred": "Purofeesa akahakanisa ekihandiiko kye ky'eby'obwegyese."
+  },
+  {
+    "en": "Technology opens up doors of new opportunities to do business.",
+    "ref": "Tekinorogye, neereetaho emiringo misya endiijo ey'eby'obushubuzi.",
+    "pred": "Tekinorogye neeha abantu emigisha y'okukora bizinesi."
+  },
+  {
+    "en": "We are patiently waiting for the installation of the street lights.",
+    "ref": "Turindiriire n'okugumisiriza, okuhisya obu barituteeraho amataara gahanguuto.",
+    "pred": "Turiyo nituteekateeka okutaho amashanyarazi aha nguuto."
+  },
+  {
+    "en": "Majority of farmers grow crops for sale.",
+    "ref": "Abahingi baingi nibahinga eby'okuguza.",
+    "pred": "Abahingi abingi nibahinga ebihingwa by'okuguza."
+  },
+  {
+    "en": "The leader has rewarded the national football team for their excellent performance.",
+    "ref": "Omwebembezi ahareize tiimu y'eihanga ekiconco ahabw'okukora gye munonga.",
+    "pred": "Omwebembezi ahaire tiimu y'omupiira gw'ebigyere eihanga omuhendo gw'okukora gye."
+  },
+  {
+    "en": "Football supporters like a winning team.",
+    "ref": "Abahagizi b'omupiira nibakunda tiimu erikusinga.",
+    "pred": "Abahagizi b'omupiira nibakunda tiimu erikusinga."
+  },
+  {
+    "en": "When locusts attack the crops, they destroy the whole agricultural economy.",
+    "ref": "Enzigye kuzirikutaahirira ebihingwa, nizishiisha byona ebirikuruga omubuhingi.",
+    "pred": "Enzigye kugyira ebihingwa, nizisindika eby'obuhingi n'oburiisa."
+  },
+  {
+    "en": "There are kickboxing competitions this weekend.",
+    "ref": "Wiikendi egi, nihaza kubaho empaka z'enshamba ngyere.",
+    "pred": "Hariho empaka z'okuteera enkuba aha wiikendi egi."
+  },
+  {
+    "en": "I was shocked when I was told that my father had died.",
+    "ref": "Nkatiina munonga ku naahuriire ngu taata afiire.",
+    "pred": "Nkatahiirwe kumanyisibwa ngu taata akafa."
+  },
+  {
+    "en": "The government provided tractors to the farmers.",
+    "ref": "Gavumenti ekaha abahingi ebyoma by'okuhingisa.",
+    "pred": "Gavumenti ehereize abahingi ebiiruka."
+  },
+  {
+    "en": "Engineers should create a professional uniting body.",
+    "ref": "Baayingyiniya bashemereire kutandikaho ekibiina ekirikubagaita.",
+    "pred": "Abanyamakono bashemereire kureetaho ekibiina ky'abakugu."
+  },
+  {
+    "en": "Five hundred six people are on antiretroviral drugs.",
+    "ref": "Abantu magana ataano na mukaaga, bari aha mibazi erikukyendeza akakooko ka siriimu.",
+    "pred": "Abantu magana ataano na mukaaga nibaragurira emibazi y'okurwanisa akakooko ka siriimu."
+  },
+  {
+    "en": "Loan schemes have supported women and youth groups.",
+    "ref": "Enkora y'okweguza esente, ehwereire guruupu z'abakazi n'eminyeeto.",
+    "pred": "Enteekateeka z'okutunga za rooni zihweire abakazi n'ebibiina by'eminyeeto."
+  },
+  {
+    "en": "The minister of sports has officially opened the school sports competition.",
+    "ref": "Minisita w'eby'emizaano, aigwiireho empaka z'amashomero omubutongore.",
+    "pred": "Minisita w'eby'emizaano, arangirire empaka z'eishomero."
+  },
+  {
+    "en": "Last year my sister bought a piece of land from her savings.",
+    "ref": "Omwaka oguhweire, mwene maawe akagura eitaka kuruga omusente eziyabaire abiikire",
+    "pred": "Omwaka oguhweire, munyanyazi akagura eitaka kuruga omu bintu ebi yaabaire arikubiika."
+  },
+  {
+    "en": "The team played so well.",
+    "ref": "Tiimu ekazaana kurungi.",
+    "pred": "Tiimu ekazaana gye munonga."
+  },
+  {
+    "en": "Independence day celebrations were cancelled.",
+    "ref": "Emikoro y'okujaguza okwetegyeka, ekashazibwamu.",
+    "pred": "Okujaguza eizooba ry'okwetegyeka kukashazibwamu."
+  },
+  {
+    "en": "Kampala capital city authority football club got their first away win this season.",
+    "ref": "Kiraabu y'omupiira ey'Ekitongore Ekirikureeberera Orurembo Kampala, yaasingura omuzaano gw'okubanza aheeru y'ekizaaniro kyabo, omu siizoni egi.",
+    "pred": "Kiraabu y'omupiira ey'Ekitongore Ekirikureeberera Orurembo rwa Kampala ekateebire omupiira gwabo ogw'okubanza ogw'okurabamu omu siizoni."
+  },
+  {
+    "en": "The signing explained that the team is ready, motivated and eagerly waiting for the match.",
+    "ref": "Omuzaani omusya ashoborwaire ngu tiimu eyeteekateekire, eine omuzimbwe, kandi etegyereize omuzaano n'ekihika kingi.",
+    "pred": "Omushomi akashoborora ngu tiimu eriyo neeteekateekire, eyehaaniire kandi eriho nayetenga omuzaano."
+  },
+  {
+    "en": "My work license was stolen.",
+    "ref": "Ebaruha yangye erikunyikiriza kukora, ekaibwa.",
+    "pred": "Rayisinsi yangye y'omurimo ekabuzibwa."
+  },
+  {
+    "en": "How can I get a National identity card quickly?",
+    "ref": "Nimbaasa nta okutunga juba endanga muntu?",
+    "pred": "Nimbaasa nta kutunga endanga muntu y'eihanga omu bwire?"
+  },
+  {
+    "en": "An epidemic is a disease that affects a large number of people within a community.",
+    "ref": "Omuzibwe n'endwara erikukwata abantu baingi omu kyanga.",
+    "pred": "Endwara erikukwataho n'endwara erikukwataho abantu baingi omu kyanga."
+  },
+  {
+    "en": "What causes the high rate in Kampala?",
+    "ref": "Ekirikwongyeza ebeeyi y'ebintu omu Kampala n'enki?",
+    "pred": "Ekirikureetera orurengo rwa Kampala rurangaanwa n'enki?"
+  },
+  {
+    "en": "The church was established with three objectives.",
+    "ref": "Ekanisa ekatandikwa n'ebigyendererwa bishatu.",
+    "pred": "Ekanisa ekatandikwa n'ebigyendererwa bishatu."
+  },
+  {
+    "en": "The recent graduate had a first-class degree.",
+    "ref": "Omwegi oherize kujwara, akatunga diguri eyeidaara ry'okubanza.",
+    "pred": "Omwegi owaherize kushoma akaba aine diguri y'ekika ky'okubanza."
+  },
+  {
+    "en": "Local leaders are urging people to keep the city clean.",
+    "ref": "Abebembezi b'ebyanga nibashaba abantu okurinda orurembo ruri oruyonjo.",
+    "pred": "Abeebembezi b'ebyaro, nibashaba abantu kuguma nibareeberera orurembo."
+  },
+  {
+    "en": "Kind people are always rewarded.",
+    "ref": "Abantu abaine embabazi buriijo nibasiimwa.",
+    "pred": "Abantu abarungi buriijo nibasharurwa."
+  },
+  {
+    "en": "They condemned police brutality.",
+    "ref": "Bakajumirira okutuntuza abantu kwa poriisi.",
+    "pred": "Bakahakanisa okunyangaraza abaporiisi."
+  },
+  {
+    "en": "National environment management authority should intervene to conserve the wetlands.",
+    "ref": "Ekitongore ky'eihanga ekirikureeberera obuhangwa bw'ensi, kishemereire kwimukiramu, kikarinda ebisharara.",
+    "pred": "Ekitongore ekirikujunanizibwa aha buhangwa bwensi, kishemereire kwejumbira omu kugumya ebisharara."
+  },
+  {
+    "en": "The accused claimed he was innocent because there was no evidence.",
+    "ref": "Kihababirwa akagira ngu akaba ataine mushango ahabw'okuba hakaba hatariho bujurizi.",
+    "pred": "Kihababirwa akagira ngu akaba ataine rubanja ahabw'okuba hakaba hatariho buhame."
+  },
+  {
+    "en": "Online courses are more convenient.",
+    "ref": "Okwegyera aha intaneti, nikwanguha.",
+    "pred": "Okushomera aha mikutu nikirungi munonga."
+  },
+  {
+    "en": "The government will work with various organizations to develop the northern region.",
+    "ref": "Gavumenti neija kukorengana n'ebitongore bingi okutungura ekicweka ky'amatemba ga Uganda.",
+    "pred": "Gavumenti neija kukorengana n'ebitongore bingi, okutunguura ekyanga ky'amatemba."
+  },
+  {
+    "en": "Fish farming is an economic activity.",
+    "ref": "Okuriisa ebyenyanja, n'omurimo gurikureeta entaasya.",
+    "pred": "Okutunga ebyenyanja n'omurimo gw'eby'obushuubuzi."
+  },
+  {
+    "en": "Members of parliament represent community members at a national level.",
+    "ref": "Abakiiki omwishengyero, nibajwekyera abantu b'omubyaro aharurengo rweihanga.",
+    "pred": "Abakiiki omwishengyero nibajwekyera abantu omu ihanga."
+  },
+  {
+    "en": "Football is an easy way of bringing communities together.",
+    "ref": "Omupiira nigwo muhanda gwanguhi ogurikuhikaanisa abantu.",
+    "pred": "Omupiira n'omuringo gw'okutunguura abantu."
+  },
+  {
+    "en": "Smart cities are the future of housing and environmental protection.",
+    "ref": "Endembo ezi barikuyonja gye nizirinda gye obuhangwa bw'ensi.",
+    "pred": "Endembo ezirikukoresa tekinologiya niziza kuhinduka omu by'obuhangwa n'obuhangwa bw'ensi."
+  },
+  {
+    "en": "All teenage girls need affordable access to sanitary pads.",
+    "ref": "Abaishiki boona nibetenga okutunga sanitare paadi.",
+    "pred": "Abaishiki boona ab'emyaka y'obukuru, nibetenga kuhikwaho sanita paadi ezirikubaasa."
+  },
+  {
+    "en": "A new flat will be constructed.",
+    "ref": "Kanyinaibiri ensya neija kwombekwa.",
+    "pred": "Eitaka risya niriija kwombekwa."
+  },
+  {
+    "en": "We need a lot of money to carry out more investigations on the case.",
+    "ref": "Nitwetenga esente nyingi, okugaruka kucondooza omushango.",
+    "pred": "Nitwetenga esente nyingi okukyondooza aha mushango."
+  },
+  {
+    "en": "Men are really respected.",
+    "ref": "Abashaija nibaheebwa ekitiinisa.",
+    "pred": "Abashaija nibakundwa munonga."
+  },
+  {
+    "en": "People have focused on Amin because of his character and what he stood for.",
+    "ref": "Abantu bateire omutima ahari Amin, ahabw'emitwarize ye, hamwe n'eki yaabaire narwanirira.",
+    "pred": "Abantu bagyenderera Amin ahabw'omugasho gwe n'ekigyendererwa kye."
+  },
+  {
+    "en": "The city will be comprised of high levels of technology.",
+    "ref": "Orurembo nirwija kubamu tekinorogye y'orurengo rwahaiguru.",
+    "pred": "Orurembo nirwija kuba rurimu tekinorogye."
+  },
+  {
+    "en": "We buy goods and sell them at a profit.",
+    "ref": "Nitugura ebintu tubiguza twiihamu amagoba.",
+    "pred": "Nitugura ebintu nitubigurira aha magoba."
+  },
+  {
+    "en": "Locals can help prevent crime by reporting wrongdoers.",
+    "ref": "Abantu b'omukyanga, nibabaaasa kuzibira ebihagaro obwo barikwanjuraabakozi babyo.",
+    "pred": "Abatuuragye nibabaasa kuzibira ebihagaro, barikuhurira abakozi b'ebihagaro."
+  },
+  {
+    "en": "Transfers are very inconveniencing.",
+    "ref": "Okuhindura aha murimo nikuteganisa.",
+    "pred": "Okuhindura omu myanya nikuteganisa."
+  },
+  {
+    "en": "There is an increase in the number of people joining the group every day.",
+    "ref": "Omuhendo gw'abantu abarikwegaita aha guruupu burizooba, gweyongyeire.",
+    "pred": "Omubaro gw'abantu abarikwetaba omu guruupu, nigweyongyera buri izooba."
+  },
+  {
+    "en": "Catholics allow some married men to become ordained priests.",
+    "ref": "Abakaturiki nibaikiriza abashaija bamwe abashweire okuhinduka abasesorodooti abatendekirwe.",
+    "pred": "Abakaturiki nibikira abashaija abashweriine kuba abasesorodooti."
+  },
+  {
+    "en": "Good quality honey will come from this region.",
+    "ref": "Obwoki burungi, nibwija kuruga omukyanga eki.",
+    "pred": "Obwoki burungi nibwija kuburwa omu kicweka eki."
+  },
+  {
+    "en": "Some times government work slows down because of delayed funds from ministries.",
+    "ref": "Obumwe n'obumwe emirimo ya Gavumenti negyenda mpora ahabw'okukyerererwa kw'esente kuruga omu minisiture.",
+    "pred": "Obumwe n'obumwe, emirimo ya Gavumenti neekyerererwa ahabw'okukyerererwa esente kuruga omu minisiture."
+  },
+  {
+    "en": "The road construction will begin this week.",
+    "ref": "Okukora oruguuto nikwija kutandika esande egi.",
+    "pred": "Okukora oruguuto, nikwija kutandika esande egi."
+  },
+  {
+    "en": "Every Christian should contribute what he can afford to the construction of the church.",
+    "ref": "Buri mukristaayo ashemereire kuhayo kyona ekyarikubaasa, ahabw'omurimo gw'okwombeka ekanisa.",
+    "pred": "Buri mukristaayo ashemereire kuhayo eki arikubaasa, okwombeka ekanisa."
+  },
+  {
+    "en": "Why do referees manipulate games?",
+    "ref": "Ahabwenki, abateezi b'efurembe barikuhindagutura emizaano?",
+    "pred": "Ahabwenki abarambuzi nibashisha emizaano?"
+  },
+  {
+    "en": "I have my birthday next week.",
+    "ref": "Ninkuza okuzaarwa kwangye esande erikwija.",
+    "pred": "Ninyeza ekiro kyangye esande erikwija."
+  },
+  {
+    "en": "How long should you wait before marrying?",
+    "ref": "Oine kutegyereza obwire burikwingana ki, okabona kushwera?",
+    "pred": "Oshemereire kumara bwire ki, otakatandikire kushwerwa?"
+  },
+  {
+    "en": "They were not eligible to start an account.",
+    "ref": "Bakaba batarikwikirizibwa kwiguraho akawunti.",
+    "pred": "Tibarabaire baine obaasisi kuta akawunti."
+  },
+  {
+    "en": "The country has high levels of unemployment and underemployment.",
+    "ref": "Eihanga riine abantu baingi abateine mirimo hamwe naabo abarikukora emirimo etabashemereire.",
+    "pred": "Eihanga riine obuzibu bw'abakozi bingi n'abakozesa bakye."
+  },
+  {
+    "en": "Police informed people to desist from any acts of criminality in this festive season.",
+    "ref": "Poriisi ekagambira abantu okwetantara ebikorwa byona ebitahikire omu bwire bw'ebiro bikuru.",
+    "pred": "Poriisi ekagambira abantu okwetantara emishango y'ebibi omu biro bikuru ebi."
+  },
+  {
+    "en": "The bank established agent and digital banking to extend banking services to the people.",
+    "ref": "Banka ekatandikaho enkora ya baagenti hamwe n'eya kompyuta okubaasa kuhisya obuheereza omu bantu.",
+    "pred": "Banka ekateekaho abakozi baayo n'okutamu obuheereza bw'okushashura empiiha aha mikutu kugira ngu bagyendereire abantu."
+  },
+  {
+    "en": "Thank God for all the good things.",
+    "ref": "Siima Ruhanga ahabw'ebirungi byona.",
+    "pred": "Nusheemererwa Ruhanga ahabw'ebintu by'obuhwezi."
+  },
+  {
+    "en": "Trading activities encourage economic development.",
+    "ref": "Eby'obushuubuzi nibireetaho entunguuka omubyentasya.",
+    "pred": "Eby'obushubuzi nibireeta entunguuka omu by'entaasya."
+  },
+  {
+    "en": "Police charge a criminal by the law.",
+    "ref": "Poriisi nejunaana omukozi w'ebihagaro erikwejunisa ebiragiro.",
+    "pred": "Poriisi neesharira omukozi w'ebihagaro omu biragiro."
+  },
+  {
+    "en": "The court accepted that it is true and there is evidence for it.",
+    "ref": "Kooti eikiriize ngu kihikire, kandi hariho obujurizi bwakyo.",
+    "pred": "Kooti ekikiriza ngu ekyo nikyoreka kandi hariho obujurizi."
+  },
+  {
+    "en": "Training opportunities should be provided to empower refugees.",
+    "ref": "Empungi bashemereire kutendekwa bakatunga emyoga erabahwere.",
+    "pred": "Empirweyo okutendekwa, empinduka zishemereire kuheebwa empungi obwengye."
+  },
+  {
+    "en": "The government allocated thirteen billion towards containing yellow fever.",
+    "ref": "Gavumenti ekataho biriyoni ikumi neishatu ez'okukora aha mushwija gw'enkaka.",
+    "pred": "Gavumenti ekata sente ezirikwingana obukaikuru ikumi n'ishatu, okurwanisa omushwija gw'enkaka."
+  },
+  {
+    "en": "The number of illiterates is alarming.",
+    "ref": "Omuhendo gw'abantu abatashomire nigutangaaza.",
+    "pred": "Omuhendo gw'abantu abatarikumanya kushoma, n'ogw'amaani."
+  },
+  {
+    "en": "Women should be educated about the different opportunities specifically present for them.",
+    "ref": "Abakazi bashemereire kushomesibwa ahamigisha erikuba eriho ahabwaabo.",
+    "pred": "Abakazi bashemereire kwegyesibwa aha miringo mingi erikuba eriho aha bakozi baabo."
+  },
+  {
+    "en": "The district has extended counselling services to the refugees.",
+    "ref": "Disiturikiti ehikize obuheereza bw'okuhuumuriza aha mpungi.",
+    "pred": "Disiturikiti ehwereire obuheereza bw'okuhuumuriza omu mpungi."
+  },
+  {
+    "en": "Students are addicted to sports betting and listening to music.",
+    "ref": "Emitima y'abaana ekahabira omuri zaara n'okuhurikiza obweshongoro.",
+    "pred": "Abeegi nibakoresa emizaano y'okutebereza zaara n'okweshongora."
+  },
+  {
+    "en": "He won a car last year.",
+    "ref": "Akasingura ekiiruka omwaka oguhweire.",
+    "pred": "Akasinga emotoka omwaka oguhweire."
+  },
+  {
+    "en": "He needed a car to ease his campaigns.",
+    "ref": "Akaba nayetaaga ekiiruka , okworobya ehururu ze.",
+    "pred": "Akaba nayenda emotoka kugira ngu yaakora kuronda akaruuru."
+  },
+  {
+    "en": "She will be responsible for monitoring the purchase of that equipment.",
+    "ref": "Naija kuba aine obujunaazibwa bw'okureebuuza okugura ebyoma ebyo.",
+    "pred": "Naija kuba omurimo gw'okureeberera okugura ebyoma ebyo."
+  },
+  {
+    "en": "Currently, we are raising funds to build the boys' dormitory.",
+    "ref": "Obwahati niturundaana esente z'okwombeka oburaaro bw'aboojo.",
+    "pred": "Obwahati, nitukora esente z'okwombeka ebyombeko by'abaana."
+  },
+  {
+    "en": "Entebbe is one of the cleanest towns in the country.",
+    "ref": "Entebbe n'emwe aha ndembo ezirikukirayo obuyonjo omuwihanga.",
+    "pred": "Entebbe n'emwe aha ndembo ezirikukirayo obuyonjo omu ihanga."
+  },
+  {
+    "en": "A good working relationship yields positive results in the community.",
+    "ref": "Enkorengana nungi ahagati y'abakozi, nerugwamu ebirungi omu kyanga.",
+    "pred": "Enkorengana nungi nizireeta ebirungi omu bantu."
+  },
+  {
+    "en": "Drinking of dirty water causes many diseases in people's lives.",
+    "ref": "Okunywa amaizi mabi, nikireeta endwara nyingi omu magara g'abantu.",
+    "pred": "Okunywa amaizi agatahikire, nikireeta endwara nyingi omu magara g'abantu."
+  },
+  {
+    "en": "The ministry of health recommends that all water for drinking should be boiled.",
+    "ref": "Minisiture y'ebyamagara, neehabura ngu amaizi g'okunywa goona baateeke.",
+    "pred": "Minisiture y'eby'amagara neehabura ngu amaizi agarikuba gari kugyema gashemereire kubanza gashohora."
+  },
+  {
+    "en": "They should help one another prosper.",
+    "ref": "Bashemereire kuhwerana ahabw'entunguuka.",
+    "pred": "Bashemereire kuhwera omu kuhwera."
+  },
+  {
+    "en": "Uganda should utilize technical solutions in the education sector.",
+    "ref": "Uganda eshemereire kwejunisa ebyemikono omu kitongore ky'eby'obwegyese.",
+    "pred": "Uganda eshemereire kukoresa oburyo omu by'obwegyese."
+  },
+  {
+    "en": "The refugees request that the government responds to their needs.",
+    "ref": "Empungi zishabire Gavumenti okuhurikiza ebyetaago byaabo.",
+    "pred": "Empungi nizetaaga ngu gavumenti ebaase kuhikiiriza ebyetengo byabo."
+  },
+  {
+    "en": "A new health center is being built in the region.",
+    "ref": "Eirwariro erisya rikweise niryombekwa omu kicweka.",
+    "pred": "Eirwariro risya, ririyo nirikorwa omu kyanga."
+  },
+  {
+    "en": "The district has established a team to monitor public servants.",
+    "ref": "Disiturikiti eteireho tiimu ey'okureebuuza abakozi ba Gavumenti.",
+    "pred": "Disiturikiti etandikireho tiimu y'okureebuuza abakozi ba gavumenti."
+  },
+  {
+    "en": "People with disabilities will have access to employment opportunities.",
+    "ref": "Abantu abatarikwebaasa abaine oburema ahamibiri yaabo, nibeija kutunga emirimo.",
+    "pred": "Abantu abaine oburema aha mibiri yaabo, nibeija kutunga emirimo."
+  },
+  {
+    "en": "What causes buildings to collapse?",
+    "ref": "Ekirikureetera ebyombeko kugwa nenki?",
+    "pred": "Ekirikureetera ebyombeko byakwataho n'enki?"
+  },
+  {
+    "en": "Government-aided schools provide good education services.",
+    "ref": "Amashomero agarikuhwerwa Gavumenti gaine obuheereza burungi.",
+    "pred": "Amashomero agatendekirwe Gavumenti, nigaha obuheereza burungi."
+  },
+  {
+    "en": "Why would the diocese be split?",
+    "ref": "Ahabw'enki obureeberezi nibwetaanisamu?",
+    "pred": "Ahabwenki obureeberezi nibubaasa kusharwamu?"
+  },
+  {
+    "en": "How can effective communication be established?",
+    "ref": "Empurizagana enungi neebaasa kutandika eta?",
+    "pred": "Obutumwa oburungi nibubaasa kuba birugiremu?"
+  },
+  {
+    "en": "Electricity is generated from running water.",
+    "ref": "Amashanyarazi nigakorwa kuruga omu maizi.",
+    "pred": "Amashanyarazi nigakorwa kuruga omu maizi agarikuruka."
+  },
+  {
+    "en": "No one knows why some workers were laid off.",
+    "ref": "Tihaine orikumanya ahabw'enki abakozi abamwe bashazirweho.",
+    "pred": "Tihaine orikumanya ahabwenki abakozi abamwe bakabingwa."
+  },
+  {
+    "en": "Most of the funding was allocated to agriculture.",
+    "ref": "Esente nyingi bakazita omuby'obuhingi n'oburiisa.",
+    "pred": "Esente nyingi zikagabwa aha buhingi n'oburiisa."
+  },
+  {
+    "en": "They reported the case to the village chairman.",
+    "ref": "Bakahababa omushango owa Mukuru w'entebe w'ekyaro.",
+    "pred": "Bakahababa omushango aha mukuru w'ekyaro."
+  },
+  {
+    "en": "He was not impeached.",
+    "ref": "Tarajunainwe",
+    "pred": "Tarahabwire."
+  },
+  {
+    "en": "Our chairman is suspected to be behind a certain group of thieves in our area.",
+    "ref": "Mukuru wentebe waitu, nateekateekwaho kuba aine ekiguruupu ky'abashuma eki arikukorengana nakyo omukyanga kyaitu.",
+    "pred": "Mukuru weitu arikuteekateekwaho nka omwe aha banyabuzi omu kyanga kyaitu."
+  },
+  {
+    "en": "There are many music students in higher institutions of higher learning.",
+    "ref": "Hariho abeegi baingi abarikushoma eby'okweshongora omu matendekyero ag'ahaiguru.",
+    "pred": "Hariho abeegi b'okweshongora baingi omu mashomero agahaiguru."
+  },
+  {
+    "en": "Many people were killed during the riots.",
+    "ref": "Abantu baingi bakaitwa omu bwimukiriro.",
+    "pred": "Abantu baingi bakaitwa omu kesharingo."
+  },
+  {
+    "en": "Her laptop was stolen on her way to school.",
+    "ref": "Raaputopu ye ekeibwa arikuza ahaishomero.",
+    "pred": "Raaputoopu ye bakamwibwa arikuruga aha ishomero."
+  },
+  {
+    "en": "She tried to chase the thief but all in vain.",
+    "ref": "Akagyezaho kwiruka aha mushuma kwonka byaba eby'abusha.",
+    "pred": "Akagyezaho kumutambira omushuma kwonka tihaine eki yaakozire."
+  },
+  {
+    "en": "The road construction has not yet started.",
+    "ref": "Okukora oruguuto tikukatandikire.",
+    "pred": "Okukora oruguuto tikukatandikire."
+  },
+  {
+    "en": "We need committed teachers to teach candidate classes.",
+    "ref": "Nitwenda abeegyesa abehaireyo, beegyese ebibiina eby'akamaririzo.",
+    "pred": "Nitwetenga abeegyesa abarikwesigwa, okwegyesa abeegi abarikwija kushoma."
+  },
+  {
+    "en": "The history teacher rarely turns up for our classroom lessons.",
+    "ref": "Omwegyesa w'eishomo ry'ebyafaayo, tarikukira kwija omu kibiina kyaitu kwegyesa.",
+    "pred": "Omwegyesa w'ebyafaayo, tarikukira kutaaha aha kibiina kyeitu."
+  },
+  {
+    "en": "Nursery children are taught how to read and identify letters of the alphabet.",
+    "ref": "Abeegi ba nasare, nibeegyesibwa okushoma hamwe n'okumanya enyuguta eza alifabeti.",
+    "pred": "Abaana b'omu mushana nibashomesibwa okushoma n'okumanya ebyoma by'omubazi."
+  },
+  {
+    "en": "Traders with the same kind of products operate in the same market.",
+    "ref": "Abashubuzi abaine ebintu ebirikushushana, nibakorera omukatare kamwe.",
+    "pred": "Abashubuzi abaine ebintu ebyo nibakorera omu katare aka."
+  },
+  {
+    "en": "Uganda national roads authority will take over road construction at the district.",
+    "ref": "Ekitongore ekirikujunanizibwa ahaby'enguuto, nikiija kutwara omurimo gw'okuzikora omu Disiturikiti.",
+    "pred": "Ekitongore ekirikukora aha nguuto omu Uganda, nikiija kutwara omu disiturikiti, okukora enguuto."
+  },
+  {
+    "en": "The defiled girl disappeared from the area.",
+    "ref": "Omwishiki owatoroboziibwe, akabura omu kyanga.",
+    "pred": "Omwishiki owahambirwe akaruga omu mwanya."
+  },
+  {
+    "en": "They donated masks to the whole community.",
+    "ref": "Bakagaba za masiki omu kyanga kyona.",
+    "pred": "Bakagabira abantu boona masiki."
+  },
+  {
+    "en": "He is admitted to the hospital.",
+    "ref": "Ahairwe ekitanda omu irwariro.",
+    "pred": "Ayesirwe omwirwariro."
+  },
+  {
+    "en": "There are checkpoints at every border district.",
+    "ref": "Buri nsharo, eriho omwanya gw'okukyebereramu.",
+    "pred": "Hariho emyanya y'okukyebera aha nsharo zoona."
+  },
+  {
+    "en": "The districts are having land disputes.",
+    "ref": "Za disiturikiti, ziine entongane omu by'eitaka.",
+    "pred": "Disiturikiti ziriho obutaikirizana ahaitaka."
+  },
+  {
+    "en": "The leaders tasked the parliamentarian to solve the problem using the colonial map.",
+    "ref": "Abeebembezi bakashaba abany'eishengyero okumaraho oburemeezi, barikukoresa maapu y'amatwaare.",
+    "pred": "Abeebembezi bakahabura omunyishengyero okumaraho oburemeezi obu arikukoresa oru maapu orurikuruga omu bwegyese."
+  },
+  {
+    "en": "There is a screening of truck drivers when entering the country.",
+    "ref": "Hariho okukyebera abavugi b'ebiiruka ebihango baaba nibataaha omu ihanga.",
+    "pred": "Hariho okukyebera abavugi ba zaakatamburo baahika omwihanga."
+  },
+  {
+    "en": "There is ignorance about the disease among the community.",
+    "ref": "Hariho obutamanya ahandwara eziri omu bantu.",
+    "pred": "Abantu tibarikumanya endwara."
+  },
+  {
+    "en": "The minister promised financial aid to all people affected by the fire.",
+    "ref": "Minisita akaraganisa abantu abaarabanisiibwemu omuriro, obuhwezi bw'esente.",
+    "pred": "Minisita akaraganisa obuhwezi bw'esente ahabantu boona abarabiremu omuriro."
+  },
+  {
+    "en": "Some of their colleagues are languishing in harsh conditions of prison.",
+    "ref": "Bagyenzi baabo abari omu bihoome  barikubi munonga.",
+    "pred": "Bamwe aha bagyenzi baabo abarikuba bari omu bihome ebirikwata."
+  },
+  {
+    "en": "The Muslim youths were represented at the meeting.",
+    "ref": "Eminyeeto y'abasiraamu nayo ebaire eriho omurukiiko.",
+    "pred": "Eminyeeto y'abasiraamu, ekarimu abajwekyerwa aha rukiiko."
+  },
+  {
+    "en": "Adults should be allowed to be independent.",
+    "ref": "Abantu abakuzire nibaikirizibwa okwetegyeka",
+    "pred": "Abantu abakuru bashemereire kuba nibaikirizibwa."
+  },
+  {
+    "en": "The soldiers should be convinced to stop fighting.",
+    "ref": "Tushemereire kushaba amahe kurekyera aho okurwana",
+    "pred": "Abaserukare bashemereire kweyikirizibwa okurekyeraho okurwanisa."
+  },
+  {
+    "en": "He called on the party members to support him.",
+    "ref": "Akashaba eb’ekibiina kye okumushagyika",
+    "pred": "Akashaba abanyabuzaare b'ekibiina kumuhagira."
+  },
+  {
+    "en": "The authors studied the incidence of corruption in local governments.",
+    "ref": "Eyahandikire akashoma oburibwenguuzu omu bitongore bya gavumenti ey’ahansi",
+    "pred": "Abashomesa bakakora okucondooza aha bw'enguzi omu gavumenti z'ebyanga."
+  },
+  {
+    "en": "The voter registers should be displayed at the parishes.",
+    "ref": "Ebitabo ebirimu abateezi b’okaruuru bishemeraire kub biri aha muruka",
+    "pred": "Ebihandiiko by'abateezi b'akaruuru bishemereire kushohora aha parishu."
+  },
+  {
+    "en": "Those that get low points will automatically be disqualified.",
+    "ref": "Abo abaratunge obubonero bukye nibazi kubingwa",
+    "pred": "Abo abarikureebeka kubi nibaza kurekwa."
+  },
+  {
+    "en": "Up to twelve people were seriously injured in the accident",
+    "ref": "Abantu bakwingana ikiumi na babiri bakatunga obuhutu ahabwa butandu",
+    "pred": "Abantu ikumi na babiri bakahutaara omu butandu."
+  },
+  {
+    "en": "What is a toe and how is it different from the engine?",
+    "ref": "Toe niki kandi neyahukana ete na ingini?",
+    "pred": "Toe ni ki kandi eri aha ingiini?"
+  },
+  {
+    "en": "There is a lot of disagreement within the party.",
+    "ref": "Hariho obutakwatagana omukibiina",
+    "pred": "Hariho obutaikirizana bwingi omu kibiina."
+  },
+  {
+    "en": "There is diversity in the way people do their research.",
+    "ref": "Hariho emiringo meingyi eyi abantu barikukoremu okukyondooza",
+    "pred": "Hariho okuhangahanga omu muringo ogu abantu barikukora okucondooza."
+  },
+  {
+    "en": "I paid the fine and my cousin was released.",
+    "ref": "Nkashashura omutango munyanyazi bamurekura",
+    "pred": "Nkashashura esente z'okubonerezibwa kandi munyaanya wangye akarurwa."
+  },
+  {
+    "en": "After some discussions, the killers left.",
+    "ref": "Ahamuheru gw’okuganiira abaitse bakagyenda",
+    "pred": "Kuhaireho okuganiira kumwe, abaisi bakaruga."
+  },
+  {
+    "en": "We have since remained very close to personal and family friends.",
+    "ref": "Kuruga obwe tutwaire turi abanywani b’ahamaara kandi ari namunywana w’ekiika kyeitu",
+    "pred": "Tukaguma twine oruganda rwa buriijo ahabw'okugira ngu turi abanywani b'omuka hamwe n'omuka."
+  },
+  {
+    "en": "Speeding can reduce fuel efficiency by up to thirty percent.",
+    "ref": "Emootoka erikwiruka juuba nekozesa amajuuta maingyi",
+    "pred": "Okuvuga aha sipiidi nikubaasa kushara amajuuta gaawe."
+  },
+  {
+    "en": "Many cars have buttons that allow turning off the overdrive gear.",
+    "ref": "Emootoka enyingi zaine obupesha burikwihaho gyiya",
+    "pred": "Emotoka nyingi ziine butonu ezirikureetera kuhindura omu mbeera y'okwiruka."
+  },
+  {
+    "en": "They are members of well-resourced and media anti-government exile groups.",
+    "ref": "Nibamwe aharyabo abari abamahurire abgyire aheeru kandi abaine ekibaine abarikuhakanisa gavunmenti",
+    "pred": "N'ab'akakiiko k'abahanguzi abaine eby'obutegyeki eby'obutegyeki eby'obutegyeki eby'obutegyeki eby'obutegyeki eby'obutegyeki e"
+  },
+  {
+    "en": "Telecom companies are secretive on doing the new interconnection fee",
+    "ref": "Kampunni z’ebyokuhurikiriza zaine ekihama omubishare",
+    "pred": "Kampuni z'amakuru zitaine mbeera y'okugamba aha kushashura esimu ezindi."
+  },
+  {
+    "en": "Things are very bad in the district.",
+    "ref": "Ebintu ni biibi munonga omu disiturikiti.",
+    "pred": "Ebintu nibiboneire munonga omu disiturikiti."
+  },
+  {
+    "en": "This raises serious issues of safety in our water transport system.",
+    "ref": "Ekinikyimutsya enshonga nkuru omubikwatireine nekyitongore kyokwohereza amaizi.",
+    "pred": "Eki nikireeta enshonga nungi y'okwerinda omu by'engyenda byaitu."
+  },
+  {
+    "en": "This was a bad move to go home.",
+    "ref": "Hakabaho entambura mbi kuza omuka.",
+    "pred": "Eki kikaba kiri kikuru kugaruka omuka."
+  },
+  {
+    "en": "Children should always shower early in the morning.",
+    "ref": "Abaana baato bashemereire kunaaba omukasheshe kaare munonga.",
+    "pred": "Abaana buriijo bashemereire kunaaba omu kasheeshe."
+  },
+  {
+    "en": "The opposition has a lot of support in northern Uganda.",
+    "ref": "Abarikuhanitsa beine abahagyizi beingyi omu matemba ga Uganda.",
+    "pred": "Aba orubaju orurikuhabura gavumenti baine abahagizi baingi omu matemba ga Uganda."
+  },
+  {
+    "en": "The government should recover the misappropriated funds.",
+    "ref": "Govunmenti eshemereire kugaruraho esente ezafiire.",
+    "pred": "Gavumenti eshemereire kugarura esente ezibatangirwe."
+  },
+  {
+    "en": "Public debates were broadcast on television.",
+    "ref": "Okuganiira kwa'bantu boona ku kworekwa aha terevijooni",
+    "pred": "Okuhajaana kw'abantu boona kukarabirwa aha terevijoni."
+  },
+  {
+    "en": "The residents were ready to fight.",
+    "ref": "Abataaka beheireyo kurwana.",
+    "pred": "Abatuuragye bakaba bateekateekire kurwana."
+  },
+  {
+    "en": "A few sectors will benefit from the government money.",
+    "ref": "Bimwe aha bitongore nibiza kuganyirwa aha sente za govumenti",
+    "pred": "Ebitongore bikye nibo by'okutunga sente za Gavumenti."
+  },
+  {
+    "en": "Many people believed in him.",
+    "ref": "Abantu bingi niba mwikiririzamu.",
+    "pred": "Abantu baingi bakamwesiga."
+  },
+  {
+    "en": "They will be punished if they don't do their work.",
+    "ref": "Nibaija kubonerezibwa baaba bataherize emirimo yaabo.",
+    "pred": "Nibaija kubonerezibwa, babaase kukora emirimo yaabo."
+  },
+  {
+    "en": "There are quite many others in that field.",
+    "ref": "Harimu abandi bingi omu mwoga ogwo.",
+    "pred": "Hariho abandi baingi omu kicweka ekyo."
+  },
+  {
+    "en": "The sports event will take place at the school's playground.",
+    "ref": "Omukoro gw'ebyemizaano niguza kuba aha kishayi ky'eishomero.",
+    "pred": "Omukoro gw'eby'emizaano nigwija kubaho aha kishaayi ky'eishomero."
+  },
+  {
+    "en": "Some war victims complained about the package that they received.",
+    "ref": "Abateirwe orutaro bakeetomboitwa ahabwa akasiimo akua baahiirwe.",
+    "pred": "Abantu abatarikwebaasa omu butegyeki baketomboitwa aha bintu ebirikubagabwa."
+  },
+  {
+    "en": "He was once the chief justice of the Supreme Court.",
+    "ref": "Akabaho mukuru w'abaramuzi omu kooti enkuru.",
+    "pred": "Akaba ari omuramuzi omukuru omu kooti erikukirayo obukuru."
+  },
+  {
+    "en": "The biggest part of Kampala city is in Buganda kingdom.",
+    "ref": "Ekicweeka kiihango eky'orurembo rwa kampala kiri omu bwakaba bwa Buganda.",
+    "pred": "Ekicweka ekihango omuri Kampala nikiri omu Buganda."
+  },
+  {
+    "en": "The new system could cost millions of shillings.",
+    "ref": "Omuringo omusya nigwija kumaraho obukaikuru bw'empiiha.",
+    "pred": "Enkora ensya neebaasa kushohoza obukaikuru bwingi."
+  },
+  {
+    "en": "Some schools receive the papers before exams are held.",
+    "ref": "Amashomero agamwe nigatunga ebigyezo bitakakozirwe.",
+    "pred": "Amashomero agamwe nigatunga ebihandiiko batakateirweho ebigyezo."
+  },
+  {
+    "en": "He borrowed a lot of money from the bank.",
+    "ref": "Akeguuza empiiha nyingi kuruga omwibikiiro rya sente.",
+    "pred": "Akagura esente nyingi omu banka."
+  },
+  {
+    "en": "Boys passed the examinations highly.",
+    "ref": "Aboojo bakahikira ebibuuzo ahaiguru.",
+    "pred": "Abaana bakakora ebigyezo kurungi."
+  },
+  {
+    "en": "The telecom companies will use the available facilities for the work.",
+    "ref": "Za kampuni z'amasimu nizaija kwejunisa ebikozeso ebiriho aha bw'emurimo.",
+    "pred": "Kampuni z'empurizagana niziija kukoresa ebintu ebirikuba biriho kukora."
+  },
+  {
+    "en": "Hiring foreign doctors will improve health services.",
+    "ref": "Okwejuniisa abashaho b'amahanga agandi nikyeija kureetaho entunguuka omu buhereza bw'ebya magara.",
+    "pred": "Okutaho abashaho abarikuruga aheeru, nikiija kutunguura obuheereza bw'eby'amagara."
+  },
+  {
+    "en": "I track my stock levels all the time.",
+    "ref": "Nindeebuuza orurengo rw'ebintu byangye obwire bwona.",
+    "pred": "Ninyondooza ebintu byangye buri kaire."
+  },
+  {
+    "en": "Pregnant mothers should visit the hospital.",
+    "ref": "Abakazi abeine enda bashemereire kuza ahirwariro.",
+    "pred": "Abakazi abaine enda bashemereire kutayaayira eirwariro."
+  },
+  {
+    "en": "They have refused to attend to any parliamentary business.",
+    "ref": "Bangire kuza omu nkiiko z'eishengyero.",
+    "pred": "Bakanga kwejumba omu by'okushaba omu ishengyero."
+  },
+  {
+    "en": "Who killed the martyrs?",
+    "ref": "N'oha owaisire abajurizi?",
+    "pred": "N'oha owoitsire abajurizi?"
+  },
+  {
+    "en": "Most of the manufacturing industries are privately owned.",
+    "ref": "Amakorero amaingi n'agabantu buntu.",
+    "pred": "Amakorero amingi agarikukora gari omu bintu nibagira ngu gari omu bantu."
+  },
+  {
+    "en": "The president did not appear at the event.",
+    "ref": "Purezidenti t'arareebekire ha mukoro.",
+    "pred": "Omwebembezi w'eihanga tarabireho aha mukoro."
+  },
+  {
+    "en": "Thursday next week marks the beginning of the verification of Ugandan traders by committee members.",
+    "ref": "Okushwijuma abashuubuzi ba Uganda, okurikuza kukorwa akakiiko, nikuza kutandika orwakana orwa sande erikwija.",
+    "pred": "Orwakataano orw'omwaka ogurikwija nirwija kubaho okweyongyera kw'abanyamakorero ba Uganda."
+  },
+  {
+    "en": "Parliament approved all the ministers appointed by the president.",
+    "ref": "Eishengyero rikaikiriza ba minisita boona abaaronzirwe purezidenti.",
+    "pred": "Eishengyero rikasharaho ba minisita boona ababaire purezidenti yaatandikaho."
+  },
+  {
+    "en": "She was promoted at her workplace.",
+    "ref": "Bakamukuza aha murimo.",
+    "pred": "Akahindurwa aha murimo gwe."
+  },
+  {
+    "en": "He was reported to the police.",
+    "ref": "Bakamuhababira aha pooriisi.",
+    "pred": "Akahababirwa poriisi."
+  },
+  {
+    "en": "Some programs have facilitated the development of rural areas.",
+    "ref": "Enteekateeka ezimwe zireesireho entunguuka omu byaro.",
+    "pred": "Puroguramu ezimwe zihwereire entunguuka omu byaro."
+  },
+  {
+    "en": "The celebration gathers people from all three countries.",
+    "ref": "Ebijagujo nibirundaana abantu boona kuruga omu mahanga ashatu.",
+    "pred": "Okujaguza nikworeka abantu kuruga omu mahanga ashatu."
+  },
+  {
+    "en": "Medical bills are very expensive.",
+    "ref": "Ebishare by'eirwariro n'eby'omuhendo gw'ahaiguru.",
+    "pred": "Ebishare by'okuragurirwa omu irwariro nibigura ahaiguru."
+  },
+  {
+    "en": "Police was deployed at all border points.",
+    "ref": "Poriisi eshukirwe aha nsharo zoona.",
+    "pred": "Poriisi ekateebwaho aha nsharo zoona."
+  },
+  {
+    "en": "A senior officer of the army has passed on.",
+    "ref": "Ofiisa mukuru w'amahe yaafa.",
+    "pred": "Ofiisa omukuru w'amahe yahwaire."
+  },
+  {
+    "en": "He is the spokesman of that ministry.",
+    "ref": "Niwe mugambirize wa minisiture egyo.",
+    "pred": "Niwe mukuru w'abanyamakuru omu minisiture egyo."
+  },
+  {
+    "en": "People with similar origins work well together.",
+    "ref": "Abantu abarikuruga hamwe nibakora hamwe kurungi.",
+    "pred": "Abantu abarikuruga omu bantu bataahi baabo, nibakorera gye hamwe."
+  },
+  {
+    "en": "Television stations employ news anchors to report and cover current situations.",
+    "ref": "Ebitebe bya tiivi nibikoresa abashomi b'amahurire kushaka n'okushoma ebirikugyenda omu maisho.",
+    "pred": "Za tiivi nizikoresa abashomi b'amahurire okuhabura aha nshonga eziriho obwahati."
+  },
+  {
+    "en": "The government is obliged to compensate people who are affected by its projects.",
+    "ref": "Gavumenti eteekwa kurihirira abantu abu emirimo yaayo erikushiishira.",
+    "pred": "Gavumenti eine obujunanizibwa kushumbusha abantu abarikukwatwa purogyekiti zaayo."
+  },
+  {
+    "en": "People commit crimes for money and survival.",
+    "ref": "Abantu nibakora ebihagaro ahabwa sente hamwe n'okubaho.",
+    "pred": "Abantu nibakora ebihagaro ahabw'esente n'okubaho."
+  },
+  {
+    "en": "As a woman ages, her fertility decreases naturally.",
+    "ref": "Omukazi yaaba naakura, emigisha ye y'okuzaara neekyendeera.",
+    "pred": "Omukazi ku ariyo naakura, oburangye bw'okutwara enda nibukyendeera."
+  },
+  {
+    "en": "We have the right to own property in this country.",
+    "ref": "Twine obugabe bw'okugira ebintu omu ihanga eri.",
+    "pred": "Twine obugabe bw'okugira eby'obugaiga omu ihanga eri."
+  },
+  {
+    "en": "This department addresses complaints against police officers.",
+    "ref": "Ekitongore eki nikikora aha barikwetombotera pooriisi.",
+    "pred": "Ekitongore eki nikikora aha mishango y'abapooriisi."
+  },
+  {
+    "en": "The journalist gave a full report of the story.",
+    "ref": "Abanyamahurire bakaha ripoota eijwire aha nshonga.",
+    "pred": "Omunyamahurire akahereza ripoota y'ekitebyo kyona."
+  },
+  {
+    "en": "He worked until one thousand eighty-one.",
+    "ref": "Akakora kuhisya rukumi kinaana n'emwe.",
+    "pred": "Akakora kuhisya enkumi ibiri makumi munaana."
+  },
+  {
+    "en": "All you do is register, open, and activate your account normally like any other platform.",
+    "ref": "Eki oine kukora n'okwehandikisa, reero okaigura obuheereza obu aha simu yaawe nabwanyima okaikiriza enkozesa y'obuheereza obu nk'oku turikukira kutwaza aha buheereza obundi.",
+    "pred": "Buri kimwe nookora nookata omu kashohoza akawunti yaawe nk'omu kikwato kyona."
+  },
+  {
+    "en": "Some cases linked to people from the Democratic Republic of Congo have been recorded in Uganda.",
+    "ref": "Abantu abarikuteekateekwa kuruga omuri Kongo bashangirwe omuri Uganda baine oburweire.",
+    "pred": "Emishango emwe erikukwatwa aha bantu kuruga omu kongo, etungire omu Uganda."
+  },
+  {
+    "en": "To treat Ebola patients and suspected cases, doctors typically isolate them in rooms.",
+    "ref": "Okuragurira abarweire abaine ebora hamwe n'abarikuteeberezibwa kuba baine ebora, abashaho nibabaahura bonka omu kishengye kyabo.",
+    "pred": "Okuragurira abarwaire ba ebora n'abaine oburwaire obutakwetegyerezibwa, abashaho nibakira kubata omu kishengye."
+  },
+  {
+    "en": "The cars are put into various categories including one for the supreme award.",
+    "ref": "Emotoka niziteebwa omungyero zaazo otaihiremu n'orugyero orw'emotoka erikuzihita.",
+    "pred": "Emotoka ziteebwaho omu kicweka kyona, kandi omwe gw'okuhangura omu mpaka z'okuhangura."
+  },
+  {
+    "en": "Governments and private entities make programs that do not take into account forest-dwelling people.",
+    "ref": "Zagavumenti hamwe na ebitongore  by'obantu buntu bakora zaa puroguraamu ezi abantu ababeisibwaho ebibira bataganyirwamu.",
+    "pred": "Gavumenti hamwe n'ebitongore bya boona, nibiteekateeka, ebi batarikukwata aha bantu abarikutuura omu bishaka."
+  },
+  {
+    "en": "People receive forms to apply after presenting a letter from the local council one.",
+    "ref": "Abantu baheebwa zaa foomu z'okushaba baaheza kworeka ebaruha y'obuhame kuruga owa mukuru w'ekyanga.",
+    "pred": "Abantu nibatunga ebihandiiko by'okushaba, ku barikugira ngu barikubuuza ebaruha kuruga omu kakiiko k'ekyaro."
+  },
+  {
+    "en": "Rwanda's minister for the East African Community said some members of their delegation would be unavailable.",
+    "ref": "Minisita wa Rwanda orikujunanwa enshoonga z’ekibiina kya Afirika y’oburugwa izooba akagira ngu abagyenyi abamwe bakaba batarikwija kubaasa kubaho.",
+    "pred": "Minisita wa Rwanda aha kibiina kya East African Community agizire ngu abantu bamwe omu bakiiki b'ekibiina nibaza kuba bataine mukwata."
+  },
+  {
+    "en": "He said he meant his words.",
+    "ref": "Akagira ngu akaba akimanyiise.",
+    "pred": "Akagira ngu akaba naayenda ebigambo bye."
+  },
+  {
+    "en": "The treaty was signed by President Yoweri Museveni and his counterparts.",
+    "ref": "Endagaano ekatibwaho omukono Yoweri Museveni  na bagyenzi be.",
+    "pred": "Endagaano ekata omu mushoro omwebembezi w'eihanga Yoweri Museveni na bagyenzi be."
+  },
+  {
+    "en": "The president warned Rwanda's enemies from within and without.",
+    "ref": "Purezidenti wa Rwanda akarabura abazigu ba Rwanda ab’omunda n’aheeru.",
+    "pred": "Omwebembezi w'eihanga akarabura abarikubangira Rwanda kuruga omu ihanga n'omu mahanga agandi."
+  },
+  {
+    "en": "The treaty was signed to re-establish the East African Community.",
+    "ref": "Endagaano ekahamibwa kugarura butsya ekibina kya Afirika ya burugwa eizooba.",
+    "pred": "Endagaano ekahamibwa okugarukamu ekibiina kya Afirika y’oburugwa izooba."
+  },
+  {
+    "en": "Lagardere demands a huge compensation from the Confederation of African football.",
+    "ref": "Lagardre neyenda eshashurwe sente nyamwingi kuruga omukitongore eki.",
+    "pred": "Lagardre neeyetenga okugarurwa sente nyingi kuruga omu kibiina ky’omupiira ekya Afirika."
+  },
+  {
+    "en": "The Confederation of African Football president Ahmad is controversial.",
+    "ref": "Omwebembezi w’ekitongore  ky’omupiira Ahmad nowekishobobo.",
+    "pred": "Omwebembezi w'ekibiina ky'omupiira ekya Afirika Ahmad naaba aine entaro."
+  },
+  {
+    "en": "World health organization wants to progress in domestic investment for surveillance activities.",
+    "ref": "Ekitongore ky’ebyamagara ekyensi yoona nikyenda kuta amaani omu by’o kucondooza .",
+    "pred": "Ekitongore ky’ebyamagara eky’ensi yoona nikyenda kuhindura aha sente ezirikuguzibwa omu kureebuuza embeera y’ebyamagara."
+  },
+  {
+    "en": "The World Health Organization hopes that the first pledge will encourage donors to the cause.",
+    "ref": "Ekitongore ky’ebyamagara ekyensi yoona nikitekateeka ngu okuraganisa kw’okubanza okwe nikwija kuba ekyokurebereho ky’okuretera abandi banyambazi bayirukangirira enkora egyo.",
+    "pred": "Ekitongore ky’ebyamagara eky’ensi yoona nikiteekateeka ngu okwongyera kw’okwenda nikwija kureetaho obuhwezi omu kuhayo obuhwezi."
+  },
+  {
+    "en": "The new government brought forward the Sudanese economic revival plan.",
+    "ref": "Gavumenti entsya eyimukize entekateeka y’okutunguura ebyentatsya.",
+    "pred": "Gavumenti ensya ekataho enteekateeka y'okugarura eby'entaasya omuri Sudan."
+  },
+  {
+    "en": "Twenty million people will be saved from illnesses.",
+    "ref": "Abantu miriyoni makumi abiri nibaija kutambirwa endwara.",
+    "pred": "Abantu miriyoni abiri nibaija kuzibwa aha bw'endwara."
+  },
+  {
+    "en": "Poland was granted deep relief on its debts.",
+    "ref": "Poland ekaheebwa okwirukangirirwa kw’amaani  aha mabanja gayo.",
+    "pred": "Poland ekatunga obuhwezi bw'okushashura amabanja gaayo."
+  },
+  {
+    "en": "Two oversight bodies were created.",
+    "ref": "Ebitongore  by’akareebi bikatebwaho.",
+    "pred": "Ebitongore bibiri by'okureberera bikateebwaho."
+  },
+  {
+    "en": "The Founding Fathers made \"out of many ones\" the national motto.",
+    "ref": "Abakitandikireho bakaihamu kimwe “mooto y’ihanga”",
+    "pred": "Abahangizi b'ekigombe bakakora ekigambo ky'eihanga ekya \"ekirikubagwa omu bantu bingi\""
+  },
+  {
+    "en": "A world of misinformation, disinformation, and misinformation is thus aided.",
+    "ref": "Ensi y’amakuru gatahikire eba yatunga omugisha.",
+    "pred": "Ensi y’okubagana amahurire, okuhindura amahurire hamwe n’okugamba kugamba omu maisho."
+  },
+  {
+    "en": "The survey was conducted in Ghana, Kenya, Nigeria, South Africa, Tanzania, and Uganda.",
+    "ref": "Okucondooza kukakorwa omuri Ghana,Kenya,Nigeria,Afirika ya mashuuma,Tanzania na Uganda.",
+    "pred": "Okucondooza kukakorwa omuri Ghana, Kenya, Nigeria, South Africa, Tanzania, na Uganda."
+  },
+  {
+    "en": "Since the time of the early advertising-supported newspapers.",
+    "ref": "Kuruga omubwire bwokuranga omu mpapura za makuru.",
+    "pred": "Kuruga omu bwire bw'empapura z'amahurire ezirikushashurirwa."
+  },
+  {
+    "en": "The revenue-maximizing goal was to reach the largest audience possible.",
+    "ref": "Ekitekateeko ky’okukanyisa esente kikecumintiriza aha kuhitsya obuhereza abantu baingi.",
+    "pred": "Ekigyendererwa ky’okukora esente kikaba kiri okuhika abantu baingi."
+  },
+  {
+    "en": "Generally, military expenditure in Africa fell by eight percent.",
+    "ref": "Omubumwe,enshohoza y’amahe omuri Afirika ekakyendeera obucweeka munaana ahari igana.",
+    "pred": "Okwongyera aha nshohoza y'amahe omuri Afirika kikasharwamu obucweeka munaana."
+  },
+  {
+    "en": "Uganda asked to join them in operations on the twenty-fifth of October but Beni declined.",
+    "ref": "Uganda ekashaba kukwatanisa nabo  aha kya makumi abiri na bitaano kwonka Beni akaanga.",
+    "pred": "Uganda ekashaba kuba neegaita omu nkora yaabo ebiro makumi abiri na bitaano okwenda kubatwarira Beni."
+  },
+  {
+    "en": "The Allied Democratic Forces were to fight the Kampala government.",
+    "ref": "Abaheekyera ba Allied Democratic forces bakaba bari ab'okurwanisa gavumenti ya Kampala.",
+    "pred": "Abahekyera b’ekibiina kya Allied Democratic Forces bakaba nibaza kurwanisa gavumenti ya Kampala."
+  },
+  {
+    "en": "National Resistance Movement leaders in Kampala were to air out their issues.",
+    "ref": "Abeebembezi b'ekibiina ky'obutegyeki ekya National Resistance Movement babaire nibaza kuhayo enshonga zaabo.",
+    "pred": "Abeebembezi ba NRM omuri Kampala bakaba bari kugamba aha nshonga zaabo."
+  },
+  {
+    "en": "The impact is at their manufacturing and distribution points.",
+    "ref": "Eki nikiija kureebekyera omu kukora n'okushohoza.",
+    "pred": "Ekirikurugamu n'ahakukora n'okuguza."
+  },
+  {
+    "en": "strikes and accusations from the opposition being politicized need to stop in Makerere",
+    "ref": "Obwediimo  hamwe n'okucwerana emanja okurikukorwa ab'eby'obutegyeki abahakani bishemereire kwemerezibwa omu yunivaasite ya Makerere.",
+    "pred": "Okwesharinga n'okuhakanisa kuruga omu bibiina ebiri kuhabura gavumenti kushemereire kurekyerera omuri Makerere."
+  },
+  {
+    "en": "Weddings and funerals are used as campaign platforms by most politicians",
+    "ref": "Emikoro yobugyenyi hamwe n'enfu  nibyejunisibwa omu kuronda obushagiki omu b'ebyobutegyeki abarikuronda akaruuru.",
+    "pred": "Okugaitwa n'okuziika nikukoresibwa ab'eby'obutegyeki abingi nk'omwanya gw'okuronda akaruuru."
+  },
+  {
+    "en": "That is only its overt manifestation.",
+    "ref": "Okwo nikwo erikweyoreka omu rwatu.",
+    "pred": "Ekyo nikyo kikwata kya kikwata."
+  },
+  {
+    "en": "This drama is captured in Daniel Kalinaki's book on Besigye.",
+    "ref": "Ekigaaniiro eki nikishangwa omu kitabo kya Daniel Kalinaki ahari Besigye.",
+    "pred": "Ekihandiiko eki nikishushana omu kitabo kya Daniel Kalinaki aha Besigye."
+  },
+  {
+    "en": "Besigye accused the National Resistance Movement of being a one-man dictatorship.",
+    "ref": "Besigye akahababira  ekibiina kya NRM kuba ekibiina ky'omuntu omwe ngamba-nyenka.",
+    "pred": "Besigye akahakanisa ekibiina ky'obutegyeki ekya National Resistance Movement ahabw'okugira ngu nikyo kibiina ekirikukwata omwe mukuru."
+  },
+  {
+    "en": "The decision was made in October one thousand nine hundred eighty-nine.",
+    "ref": "Okucwamu oku akakukora Okwaikumi, rukumi rwenda kinaana na gumwe.",
+    "pred": "Okusharamu kukakorwa omu kwezi kwa ikumi enkumi ibiri na munaana."
+  },
+  {
+    "en": "If they did not comply more pliant people would be found.",
+    "ref": "Kuri nookgira ngu tibaraikiriize, bakaba nibaza kubona abandi abaraikirize.",
+    "pred": "Kubarikuba batarikukuratira, abantu abandi nibaza kushangwa."
+  },
+  {
+    "en": "There is continued heavy gunfire in the Democratic Republic of Congo town of Beni.",
+    "ref": "Okurwana kw'amaani nikugumizamui omuri DRC omu rurembo rwa Beni.",
+    "pred": "Hariho okurasha amasasi omu rurembo rwa Beni omuri kongo."
+  },
+  {
+    "en": "The closed-circuit television cameras were installed in Kampala Metropolitan Policing Area.",
+    "ref": "Kamera -entatsi eza CCT bakazita omuri Kampala n'emyanya eyetooroire orurembo.",
+    "pred": "Za kamera z'ahanguuto zikateebwaho omu kicweka ky'aha poriisi omuri Kampala."
+  },
+  {
+    "en": "The situation was very tense by the time I arrived.",
+    "ref": "Embeera ekaba eri oy'obunkenke omu bwire obu naiziire.",
+    "pred": "Eshonga ekaba eshobiire munonga obu ndikubaho."
+  },
+  {
+    "en": "It all seemed rehearsed.",
+    "ref": "Kikareebeka nk'ekirabirwemu.",
+    "pred": "Buri kimwe kikaba kiri kugyira."
+  },
+  {
+    "en": "Boda Boda riders disregard traffic rules.",
+    "ref": "Abavugi ba bodaboda tibarikukuratira mateeka g'ebiiruka.",
+    "pred": "Abavugi ba bodaboda tibarikufayo aha biragiro by'ahanguuto."
+  },
+  {
+    "en": "The pathway sits at the heart of several other biological processes.",
+    "ref": "Omuhanda gwakyo nigushutama ahagati ya bingi ebirikugyenda omu maisho omu mubiri.",
+    "pred": "Omuhanda ogu nigutwara aha kigumire kya buri kintu."
+  },
+  {
+    "en": "Local Councils and the communities must take the lead in policing.",
+    "ref": "Obukiiko bw'ebyaro hamwe n'abantu bashemereire kwebembera omurimo gw'okukuuma ebiragiro n'obutebenkana.",
+    "pred": "Zaakanso z'ebyanga hamwe n'abantu, baine kutwara obusinguzi omu kuperereza."
+  },
+  {
+    "en": "He said the solution to the first two categories is criticism.",
+    "ref": "Akagira ngu eky'okukora aha miringo ebiri eby'okubanza ni n'okujumiirira.",
+    "pred": "Akagira ngu oburyo bw'ebiro bya kabiri n'ebiri nibwo burikwetengyesa."
+  },
+  {
+    "en": "He took a burden off my shoulders.",
+    "ref": "Akihaho omugugu aha maju gangye.",
+    "pred": "Akamwemereza omushagama."
+  },
+  {
+    "en": "As windshield wiper blades age, they lose much of their flexibility.",
+    "ref": "Obusimura bwebirahuri bwakura niburekyeeraho kwehinduura kurungi.",
+    "pred": "Obutimba bw'omukyehuubo obwahati nibukyendera ahabw'okugira ngu nibukyendera aha mubiri."
+  },
+  {
+    "en": "Where does it get money to finance its programs?",
+    "ref": "Nikihankahi sente z'okwirukyirira entebeekanisa zaabo.",
+    "pred": "Ni aha nshonga ki ekyo kushashurira puroguramu zaayo?"
+  },
+  {
+    "en": "Many organizations don’t have money.",
+    "ref": "Ebitongole ebyingi tibiine sente.",
+    "pred": "Ebitongore bingi tibirimu sente."
+  },
+  {
+    "en": "Political analysts are concerned with the opposition's separation.",
+    "ref": "Abakugu omu by'obutegyeki bakwatsirweho okwahukana kw'ebibina ebirikuhakanitsya gavumenti.",
+    "pred": "Abakugu omu by'obutegyeki nibateekateeka aha kureetaho kw'orubaju orurikuhakanisa gavumenti."
+  },
+  {
+    "en": "He missed the deadline for his assignment.",
+    "ref": "Tarahiikirize enkomo y'omurimo gwe.",
+    "pred": "Akaremwa kuhika aha kiro k'okukora omurimo gwe."
+  },
+  {
+    "en": "His parents didn't know his academic performance was poor.",
+    "ref": "Abazeire be bakaba batarimanya kuyabeire nakora kubi omu byokusoma.",
+    "pred": "Abazaire be bakaba batarikumanya ngu akaba ari omwegi mubi."
+  },
+  {
+    "en": "Some people from Western Uganda like eating millet.",
+    "ref": "Abantu abamwe kuruga omuri buregyegwaizooba bwa uganda nibakunda kurya oburo.",
+    "pred": "Abantu abamwe kuruga omu burugwa izooba bwa Uganda nibakunda kurya oburwaire."
+  },
+  {
+    "en": "Different African countries have their special dishes.",
+    "ref": "Amahanga agatari gamw na gamwe omu africa geine emere zitarikushushana.",
+    "pred": "Amahanga g'omu Africa agatari gamwe gaine ebyokurya ebya gye."
+  },
+  {
+    "en": "Her parents created a college savings account after her birth.",
+    "ref": "Abazirebe bakatandika kubiika sente kubamuziire.",
+    "pred": "Abazaire be bakatandikaho akawunti y'okubiika kwaheza kw'omwegi ahanyima y'okutunga."
+  },
+  {
+    "en": "She had a voice singing outside the door.",
+    "ref": "Akahurira iraka niryeshongora aheru yogwigi.",
+    "pred": "Akaba aine eiraka ry'okweshongora aheeru y'orwigi."
+  },
+  {
+    "en": "He has been voted president of the country.",
+    "ref": "Yarondwa kuba omwebembezi  w'ihanga.",
+    "pred": "Atungire oburuuru nk'omwebembezi w'eihanga."
+  },
+  {
+    "en": "There is good security in the city.",
+    "ref": "Hariho ebyokweriinda  birungi omu rureembo.",
+    "pred": "Hariho eby'okwerinda birungi omu rurembo."
+  },
+  {
+    "en": "We do not have daycares and nursery schools in our area.",
+    "ref": "Titwine mashomero g'okureeberera abaana bato na za nasare  omu kicweka kyaitu.",
+    "pred": "Tihariho ebitongore by'okureeberera abaana n'okushomera eby'okubanza omu kyanga kyaitu."
+  },
+  {
+    "en": "Some witnesses do not narrate the incidents clearly and end up confusing everyone.",
+    "ref": "Baakareebi abamwe tibarikushobororagye ebyabiireho bahendera baburaburirize abantu boona.",
+    "pred": "Abajurizi abamwe tibarikugamba kurungi kandi nibahindura abantu boona."
+  },
+  {
+    "en": "She promised to give me a call in an hour.",
+    "ref": "Akaraganisa kunteerera omu shaaha emwe.",
+    "pred": "Akaraganisa kumurabura omu shaha emwe."
+  },
+  {
+    "en": "He thinks the existence of combs is an inconvenience.",
+    "ref": "Naateekateeka ngu okubaho kw'ebishunshura n'okuteganisibwa.",
+    "pred": "Naateekateeka ngu okugira emibazi n'eky'oburemeezi."
+  },
+  {
+    "en": "How are you going to protect her?",
+    "ref": "Nooyija kumurinda ota?",
+    "pred": "Nooyija kukwatanisa ota?"
+  },
+  {
+    "en": "By the look on her face, she is stressed.",
+    "ref": "Kurugirira aha ndeebeka ye aha maisho,aine ebimuruhize.",
+    "pred": "Omu muryango gw'omugasho, naateekateeka ngu aine oburemeezi."
+  },
+  {
+    "en": "The kraal is dirty, please clean it.",
+    "ref": "Ekiraaro n'ekirofa,kiyonje.",
+    "pred": "Ekibira kiri ekitinzi, oshemereire kwehayo."
+  },
+  {
+    "en": "He was panting as he climbed up the hill.",
+    "ref": "Akaba naahahagira  obwo arikutemba akashozi.",
+    "pred": "Akaba aine enyonyi obu yaarabura aha kishaka."
+  },
+  {
+    "en": "The stone broke into extra smaller pieces.",
+    "ref": "Eibare rikashatuka ryarugamu obundi bucweeka bukye.",
+    "pred": "Ekitimba kikashishwa kuhinduka ebicweka bikye."
+  },
+  {
+    "en": "Their school team won the hockey match last evening.",
+    "ref": "Tiimu y'eishomero ryabo esingire empaka za hoki nyomwebazyo omu mwabazyo.",
+    "pred": "Tiimu y'omu ishomero ryabo, ekasinga omuzaano gw'okwiruka omu kiro ekiro ekihwire."
+  },
+  {
+    "en": "His birthday party didn't go as he had planned.",
+    "ref": "Embaga ye y'amazarwa tebiire  nkoku abaiire naagyenda.",
+    "pred": "Embaga ye y'okujaguza tikurabiremu nk'oku yaateekateekire."
+  },
+  {
+    "en": "He shot someone for knocking on his car.",
+    "ref": "Akateera omuntu amasasi ahabwokutomera motoka ye.",
+    "pred": "Akarasha omuntu ahabw'okutema emotoka ye."
+  },
+  {
+    "en": "The government has revised several parts of the constitution over the years.",
+    "ref": "Gavumenti ehindwire obucweka bwingi bw'engyenderwaho omu myaka yoana.",
+    "pred": "Gavumenti eyongyeire ebicweka bingi by'engyenderwaho omu myaka."
+  },
+  {
+    "en": "She qualified for the international golf competition.",
+    "ref": "Akarabamu kuza omu mpaka za gorufu ez'ensi yoona.",
+    "pred": "Akatunga obukugu bw'okuteera omu mpaka z'omupiira gw'engaro ez'amahanga goona."
+  },
+  {
+    "en": "Some countries protect local companies from foreign competition.",
+    "ref": "Amahanga agamwe nigarinda amakorero g'abantu baaryo okuhatana naago agaheeru.",
+    "pred": "Amahanga agamwe nigareeberera kampuni z'omwihanga okurwanisa ezaheeru."
+  },
+  {
+    "en": "The Uganda National Examinations Board is under the Ministry of Education and Sports.",
+    "ref": "Ekitongore ky'ebigyezi ekya UNEB kiri ahansi ya minisiture y'eby'obwegyetse.",
+    "pred": "Ekitongore ky'eby'okukora ebigyezo omu Uganda, kiri omu minisiture y'eby'obwegyese n'emizaano."
+  },
+  {
+    "en": "She replied to his letter yesterday.",
+    "ref": "Agarukiremu  ebaruha ye nyomwebazyo",
+    "pred": "Akaherize ebaruha ye nyomwebazyo."
+  },
+  {
+    "en": "She cannot have a big wedding because of the pandemic.",
+    "ref": "Takagira embaga y'okugaitwa mpango ahabw'ebigwa bitararikire",
+    "pred": "Tarikubaasa kugaitwa omu kugaitwa kwingi ahabw'endwara ruranda nsi."
+  },
+  {
+    "en": "You will start experiencing symptoms of coronavirus three days after infection.",
+    "ref": "Notandikida kutunga obubonero bw'akakooka ka Corona bwanyima y'ebiro bishatu bwamara kukukwata.",
+    "pred": "Noija kutunga obubonero bw'akakooko ka korona ebiro bishatu bwanyima y'okukwatwa."
+  },
+  {
+    "en": "The coronavirus spreads easily among crowds.",
+    "ref": "Akakooko ka Corona nikatambura omu bantu aberundaine aho naaho.",
+    "pred": "Korona neeyongyera kujanjaara omu bantu baingi."
+  },
+  {
+    "en": "Remember to cut your nails short.",
+    "ref": "Ijuuka kuchwa ebyara byawe.",
+    "pred": "Shemereire kushara amaino gaawe."
+  },
+  {
+    "en": "I have up to tomorrow to hand in the assignment.",
+    "ref": "Nyine kuhitsya nyekyakare kuheerezayo ebi nkozire.",
+    "pred": "Nyine ekiro ekihingwire kuhayo omurimo gw'okushoma."
+  },
+  {
+    "en": "Do you know the password to his phone?",
+    "ref": "Noomanya ekishumuruzo ky'esimu egi?",
+    "pred": "Noomanya ekyeshaaha ky'omukutu kwe?"
+  },
+  {
+    "en": "What has happened to the light in your room?",
+    "ref": "Etaari eri omu kishegye kyawe yabaki?",
+    "pred": "Ekyabaireho aha rurimi rwawe n'enki?"
+  },
+  {
+    "en": "That is where she hangs her dresses.",
+    "ref": "Aho niho ari kuhanika emyenda ye.",
+    "pred": "Ekyo niyo yashwekyereza za dresi."
+  },
+  {
+    "en": "Whose daughter is that?",
+    "ref": "Ogwe nimuhara wooha?",
+    "pred": "Omuhara ogwo ni oha?"
+  },
+  {
+    "en": "I am waiting for you on the second floor.",
+    "ref": "Nkutegyeraize aha fuuro ya kabiri.",
+    "pred": "Ninyebuuza aha kishengye kya kabiri."
+  },
+  {
+    "en": "I met him at the office.",
+    "ref": "Nkamubugana aha ofiisi.",
+    "pred": "Nkamubugana omu ofiisi."
+  },
+  {
+    "en": "Each minister was asked to deliver a report during the meeting.",
+    "ref": "Buri muheereza wa gavumenti akashabwa kuheerezayo ripoota omu ruteerane.",
+    "pred": "Buri minisita akashabwa kuhayo ripoota omu rukiiko."
+  },
+  {
+    "en": "The bishop cautioned the congregation against cheating in competitions.",
+    "ref": "Omureeberezi arabwire abashomi aha kwiba omu mpaka.",
+    "pred": "Ow'obureeberezi, akarabura abantu okwetantara okwiba omu mpaka."
+  },
+  {
+    "en": "The residents complained about the small parking yard at the supermarket.",
+    "ref": "Abataka baketomboita ahabw'omwanya mukye gw'okumpaakingaho aha ahanduka.",
+    "pred": "Abatuuragye baketomboitwa ahabw'omwanya mukye gw'okubasika omu suupaketi."
+  },
+  {
+    "en": "Coronavirus has killed so many people in the world.",
+    "ref": "Tsenyinga omukambwe aitsire abantu baingi omunsi.",
+    "pred": "Korona eyitsire abantu baingi omu nsi."
+  },
+  {
+    "en": "His team won the champions league last year.",
+    "ref": "Tiimu ye ekahangura liigi y'emanzi omwaka oguhaigwire.",
+    "pred": "Tiimu ye ekahangura ekikopo ky'ensi yoona omwaka oguhweire."
+  },
+  {
+    "en": "The football team struggled to score a goal in the second half.",
+    "ref": "Tiimu y'omupiira akarwana okunywisa gooro omu kicweka kya kabiri.",
+    "pred": "Tiimu y'omupiira ekagwa kuteeba gooro omu kicweka ky'akabiri."
+  },
+  {
+    "en": "The job applicants were required to submit their resumes and cover letter during the application process.",
+    "ref": "Abaabaire nibashaba emirimo bakashabwa kuhayo amabaruha hamwe n'ebihandiiko birikubakwataho baaza kushaba emirimo.",
+    "pred": "Abarikwenda kutunga omurimo, bakaba nibateekwa kuhayo ebaruha n'ekigambo ky'okuhayo omurimo omu kushaba kwabo."
+  },
+  {
+    "en": "He was arrested on suspicion of breaking into the company office.",
+    "ref": "Bamukwatsire ahabw'okuteeberezibwa kuba ahenzire akataha omu ofiisi nza kampuni.",
+    "pred": "Akakwatwa ahabw'okuteekateekwaho ngu akaba arikuiba omu ofiisi ya kampuni."
+  },
+  {
+    "en": "Most criminals are very hurtless.",
+    "ref": "Abanyarubanja abaingi tibaine nsaasi.",
+    "pred": "Abakozi b'ebihagaro abaingi tibaine maziina."
+  },
+  {
+    "en": "The land is very valuable.",
+    "ref": "Eitaka n'eryomuhendo munonga.",
+    "pred": "Eitaka n'ery'omugasho."
+  },
+  {
+    "en": "The little children waved at their parents while leaving.",
+    "ref": "Abaana bakahubira emikono abazaire baabo obuba baire barikugyenda.",
+    "pred": "Abaana bato bakakwata abazaire baabo baaba nibaruga."
+  },
+  {
+    "en": "Loneliness could lead to depression.",
+    "ref": "Okuba wenka nikubaasa kukureetera okubrwa obusingye.",
+    "pred": "Okugira enkozi y'omutaano nikibaasa kureetera okweyikiririzibwa."
+  },
+  {
+    "en": "The couple has been married for ten years now.",
+    "ref": "Abakundaine bashwerine kumara emwaka ikumi obwahati.",
+    "pred": "Abashwereine baine omusheija oguza omu mwaka ikumi."
+  },
+  {
+    "en": "What are some of the commonly used herbs in Uganda?",
+    "ref": "Ni bishaka ki ebirikukinzayo kukoreesibwa omu Uganda?",
+    "pred": "Ni bimwe aha bimwe ebirikukoresibwa omu Uganda?"
+  },
+  {
+    "en": "Our team earned four points from yesterday's football match.",
+    "ref": "Tiimu yaitu efunire obubonero buna omu muzaano gw'omupiira gwa nyomwabanzyo.",
+    "pred": "Tiimu yaitu ekatunga obubonero buraingwa kuruga omu muzaano gw'omupiira ogw'omwebazyo."
+  },
+  {
+    "en": "Our family had nowhere to go after our house had been destroyed in the flood.",
+    "ref": "Eka yaitu ekaba etaine aherikubaasa kugyenda bwanyima y'enju yaitu kushishwa omwegyemure.",
+    "pred": "Eka yaitu ekaba etarikubaasa kuhunga ahanyima y'okushenyuka enju yaitu omu mwegyemure."
+  },
+  {
+    "en": "Ten of the prisoners were returned to the country today.",
+    "ref": "Ikumi aha batsibe baagarurwa om'eihanga erizooba",
+    "pred": "Abasibe ikumi, bakagarurwa omwihanga erizooba."
+  },
+  {
+    "en": "The protesters insisted that the police officer shot that man dead because of his skin color.",
+    "ref": "Abeshaaringi bagumiza kimwe ngu ofiisa wa poriisi niiwe warashire omushaija ofire ahabw'eragi y'omubiri gwe.",
+    "pred": "Abeshaaringi bakaguma nibagira ngu omuporiisi akarasha omushaija ogwo ahabw'omugoye gwe."
+  },
+  {
+    "en": "People should distance themselves from others to prevent the spread of coronavirus.",
+    "ref": "Abantu baine kweheereza emwanya kurunga ahabandi kwetantara okujanjaara kwa tsenyinga omukabwe.",
+    "pred": "Abantu bashemereire kwehara abandi, okuzibira okujanjaara kw'akakooko ka korona."
+  },
+  {
+    "en": "Politicians should respect the Constitution.",
+    "ref": "Ab'eby'obutegyeki baheereze ebiragiro ekitiinisa.",
+    "pred": "Ab'eby'obutegyeki bashemereire kugira ekitiinisa aha biragiro."
+  },
+  {
+    "en": "She was born blind.",
+    "ref": "Akazaarwa atarikureeba.",
+    "pred": "Akazaarwa ataine mura."
+  },
+  {
+    "en": "The farm has cattle for both beef and dairy.",
+    "ref": "Faamu aine ente ez'enyama hamwe n'amate.",
+    "pred": "Eirindiro riine ente z'okurya n'okusharuura."
+  },
+  {
+    "en": "He joined the army at sixteen years.",
+    "ref": "Akengaita aha mahe obuyabaire aine emwaka ikumi na mukaaga.",
+    "pred": "Akaza omu mahe aha mwaka ikumi na mukaaga."
+  },
+  {
+    "en": "I saw a stranger entering that house.",
+    "ref": "Nkareeba omugyenyi arikutaaha omunju egyo.",
+    "pred": "Nkareeba omuntu otarikumanywa aha nju egyo."
+  },
+  {
+    "en": "An ostrich has the longest legs.",
+    "ref": "Maaya niyo aine amaguru agarikukirayo oburaingwa.",
+    "pred": "Ostrich eine amaguru agakirikukirayo obwingi."
+  },
+  {
+    "en": "My students make me upset.",
+    "ref": "Abeegi bangye nibanyizya.",
+    "pred": "Abeegi bangye nibeemereza."
+  },
+  {
+    "en": "Some girls have become pregnant during the lockdown.",
+    "ref": "Abeishiki abingi bagiiziire enda omu kwesibirana/lockdown.",
+    "pred": "Abaishiki abamwe bakatwara enda omu bwire bw'omukingo."
+  },
+  {
+    "en": "Some families are struggling to feed their children.",
+    "ref": "Amaka gamwe nigagumirwa kurisya abaana.",
+    "pred": "Amaka agamwe gariyo nigashanga okurya abaana baago."
+  },
+  {
+    "en": "She refused to participate in the company's inter-departmental sports activities.",
+    "ref": "Akanga kwejumbiira omu mizaano y'ebicweka bitari bimwe na bimwe by'ekitongore.",
+    "pred": "Akanga kwejumbira omu mizaano y'ebitongore."
+  },
+  {
+    "en": "Many people in this area will be buried by the landslide if they do not relocate.",
+    "ref": "Abantu bingi omu mwanya ogu nibaza kuzikwa  itaka eririkutsinduka baaba batafurukiire.",
+    "pred": "Abantu baingi omu mwanya ogu nibaija kuziikwa eitaka ryabaire tirikuruga omu mwanya ogundi."
+  },
+  {
+    "en": "We had to reduce our wedding guest list to twenty people because of the pandemic.",
+    "ref": "Tuka kyendeza orukarara rwa'abagyenyi beitu aha kugaitwa kuba amakumi abiri ahabwa pandemic.",
+    "pred": "Tukaba twine kucwamu abagyenyi makumi abiri ahabw'endwara ruranda nsi."
+  },
+  {
+    "en": "I have never donated blood.",
+    "ref": "Tkagaabagaho eshaho eshagama.",
+    "pred": "Tinkagabire eshagama."
+  },
+  {
+    "en": "Some of my friends think that my mother-in-law is pretending to help me so that she can spy on my family.",
+    "ref": "Abanyani bagye bamwe nibagiira ngu aine nayebuzabuza ngu nanyamba kwenda kuurebuza ebirikukwata aha maka gagye.",
+    "pred": "Bamwe aha banywani bangye nibateekateeka ngu nyina akarikwesharinga kugira ngu arikubaasa kureeba eka yangye."
+  },
+  {
+    "en": "There is a mobile application to help people order for food without having to go to the restaurant.",
+    "ref": "Hariho  okushaba  okw'omusiimu   okurikuyamba abantu okutumisa eby'okurya batabandize baaza ahu barikutekyera.",
+    "pred": "Hariho omwoga gw'okushuburwa aha madaara g'okugura eby'okurya, abantu batabaasa kugura eby'okurya batabaasa kugura eby'okurya batabaasa kugura"
+  },
+  {
+    "en": "Muslims do not eat pork because it is a sin in their religion.",
+    "ref": "Abasiramu tibarikurya mpuunu ahakuba n'ekibi omunyikiriza yaabo.",
+    "pred": "Abasiraamu tibarikurya enkoko ahabw'okuba nikyereka omushango omu diini yaabo."
+  },
+  {
+    "en": "She is very excited about starting her new job tomorrow.",
+    "ref": "Ashemereirwe aha kutandika omurimo gwe omusya nyenkyakare.",
+    "pred": "Aine amasiko mingi ahabw'okutandika omurimo gwe ogusya nyenkyakare."
+  },
+  {
+    "en": "The whole family was shocked when my sister got pregnant at sixteen years.",
+    "ref": "Ekiika kyona kikekanga obu munyanyazi yatungire enda aha myaka ikuuni n'amukaga.",
+    "pred": "Eka yoona ekashanga ekiniga obu murumuna wangye yaaza kwiina aha mwaka ikumi na mukaaga."
+  },
+  {
+    "en": "This stadium accommodates only six thousand people.",
+    "ref": "Ekishaha nikishitamisa abantu kakaaga booka.",
+    "pred": "Ekishaayi eki nikihikiiriza abantu mukaaga."
+  },
+  {
+    "en": "He is one of the trainees at our company.",
+    "ref": "Ni omwe aha barikutendekwa ahakitongore kyeitu.",
+    "pred": "Ni omwe aha beegi abari kukora kampuni yaitu."
+  },
+  {
+    "en": "She runs her salon with two assistants.",
+    "ref": "Natambuza saruni ye nabayambi babiri.",
+    "pred": "Naakora saluuni ye n'abakugu babiri."
+  },
+  {
+    "en": "Your mother bought a green dress from my shop yesterday.",
+    "ref": "Maama wawe aguzire ekiteteyi kya binyansi mu duuka ryangye ny'omwebazo.",
+    "pred": "Maama waawe akagura ekiteteeyi ky'ekyekyere omu duuka yangye nyomwebazyo."
+  },
+  {
+    "en": "The prices of products usually go high due to an increase in taxes.",
+    "ref": "Emihendo y'ebintu obumwe neza ahaiguru ahabw'okweyongyera omumishoro.",
+    "pred": "Emihendo y'ebintu buriijo neeyongyera ahaiguru ahabw'okwongyera emishoro."
+  },
+  {
+    "en": "A new tax was imposed on internet bundles.",
+    "ref": "Omushoro omusya guteirwa aha yintaneti.",
+    "pred": "Omushoro musya gukateebwa aha za intaneeti."
+  },
+  {
+    "en": "My food order was delivered on time.",
+    "ref": "Eby'okurya ebinashabire bimpikireho omu bwiire.",
+    "pred": "Ebyokurya byangye bikahikwaho omu bwire."
+  },
+  {
+    "en": "She was appreciated for her impactful missionary education service.",
+    "ref": "Akasiimwa ahabwo kukwatwaho k'obuyambi obuyaherize omuby'obwegyese.",
+    "pred": "Akasiimwa ahabw'obuheereza bwe oburikuhindura eby'obwegyese."
+  },
+  {
+    "en": "There are more media houses in Uganda today.",
+    "ref": "Hariho ebibiina by'amahurire bingi omw'eihanga erizooba.",
+    "pred": "Ebiro ebi harimu amakuru maingi omu Uganda."
+  },
+  {
+    "en": "In most sports games, there is always a team member defending an opponent.",
+    "ref": "Omuri ibara muzaano haba harimu omuzaani oba naagyezaho kuremesa omuteebi.",
+    "pred": "Omu mizaano emingi, hariho omu tiimu omwe orikurinda omuzaani wa tiimu etarikuhakanisa."
+  },
+  {
+    "en": "There is a dead body that was found in the bush.",
+    "ref": "Hariho omutumbi ogwashangirwe omu kishaka.",
+    "pred": "Hariho omurambwe ogu yashangwa omu kishaka."
+  },
+  {
+    "en": "Lodges are relatively cheaper than hotels.",
+    "ref": "Zaaroogi  tizirikuzimba waagyeragyeranisa na zaahooteeri",
+    "pred": "Oburaaro nibutwara esente nkye okukira hooteeri."
+  },
+  {
+    "en": "I enjoyed watching the animal documentary.",
+    "ref": "Nkashemezibwa okureeba akatambi k'eb'yenyamaishwa.",
+    "pred": "Nkakunda kureeba ebyafaayo by'enyamaishwa."
+  },
+  {
+    "en": "The lion is one of the major predators in the jungle.",
+    "ref": "Ekicuncu nikyo kimwe ahanyamaishwa ezikira kurya ezindi omwishwa.",
+    "pred": "Ekicuncu n'omwe aha bishuma abarikukira kugwera omu kishaka."
+  },
+  {
+    "en": "Most poachers used tools such as guns.",
+    "ref": "Abahiiga omumarindiro g'enyamaishwa abiingi bakoreza ebikwato nk'embundu.",
+    "pred": "Abashuma abingi bakakoresa ebikwato nk'embundu."
+  },
+  {
+    "en": "Have you ever traveled to any country before?",
+    "ref": "Waratambwireho okagira eihanga eriwazamu?",
+    "pred": "Waaba noogyenda omu mahanga goona?"
+  },
+  {
+    "en": "He was called to the police station to give a statement.",
+    "ref": "Akeetwa aha pooriisi kukora sitatimenti",
+    "pred": "Akashabwa aha poriisi kugamba ekiteebe."
+  },
+  {
+    "en": "I logged into my email address using his computer.",
+    "ref": "Nkatandika kukoresa endagiiriro yangye y'ahamutimbagano ndikukoresa kompyuta ye.",
+    "pred": "Nkata omukutunga ebaruha ya e-mail yaangye arikukoresa kompyuta ye."
+  },
+  {
+    "en": "Companies have heavily invested in technology.",
+    "ref": "Zaa kampuni zitiire empiiha nyingi omubya tekinologiya.",
+    "pred": "Kampuni zikozire munonga omu tekinorogye."
+  },
+  {
+    "en": "I wish she gets well soon.",
+    "ref": "Nkabaasibwaki akira juba.",
+    "pred": "Ninyetenga kuba naagira gye."
+  },
+  {
+    "en": "The mass vaccination against the coronavirus is ongoing in the country.",
+    "ref": "Okukingira abantu boona akakooko ka korona kukwaitse nikubaho omu eihanga.",
+    "pred": "Okusirika korona nikukorwa omu ihanga."
+  },
+  {
+    "en": "The car knocked down a motorcyclist at the corner of the road.",
+    "ref": "Emotoka ekatomera omuvugi w'epiki aha koona y'oruguuto.",
+    "pred": "Emotoka ekateera omuvugi aha kashuuru ka ruguuto."
+  },
+  {
+    "en": "Very few women have an interest in football.",
+    "ref": "Ni abakazi bakye abarikuhagira omupiira gw'ebigyere.",
+    "pred": "Abakazi bakye munonga nibo barikwenda omupiira."
+  },
+  {
+    "en": "Tanzania is not a landlocked country like Uganda.",
+    "ref": "Tanzania neeyatana n'enyanja empango kwonka Yuganda yo tikwo eri.",
+    "pred": "Tanzania teri ihanga eririkweshereka Uganda."
+  },
+  {
+    "en": "This coronavirus disease will one day be history.",
+    "ref": "Endwara ya Korona eizooba rimwe neija kuba ekyafaayo.",
+    "pred": "Endwara ya Korona egi, neija kuba ebyafaayo omu bwire butari bwa butoosha."
+  },
+  {
+    "en": "What is the role played by local leaders in the community?",
+    "ref": "Ni mugasho ki ogu abeebembezi b'ahansi baine omukyanga.",
+    "pred": "Omurimo oguri omu bantu, oguri omu bantu nibuuha?"
+  },
+  {
+    "en": "We slashed the grass in the compound.",
+    "ref": "Tukashuusa obunyansi omu mbuga.",
+    "pred": "Tukateera eitaka omu kibuga."
+  },
+  {
+    "en": "My uncle died last year.",
+    "ref": "Tatento akafa omwaka ogwahwiire.",
+    "pred": "Tatento akafa omwaka oguhweire."
+  },
+  {
+    "en": "There is no cure for that disease.",
+    "ref": "Tihariho omubazi ogw'okutamba endwara egy.",
+    "pred": "Tihariho kikora ky'endwara egyo."
+  },
+  {
+    "en": "She starved to death because nothing was there to eat.",
+    "ref": "Akaitwa enjara ahabw'okubura kw'eky'okuta omuri kyafubire.",
+    "pred": "Akaitwa ahabwokuba tihariho kyona ekiyabaasa kurya."
+  },
+  {
+    "en": "After his father's death, he became the head of the family.",
+    "ref": "Bwanyima y'okufa kwa ishe, akahinduka mukuru w'eka.",
+    "pred": "Ku ishe yaafa, akaba omwebembezi w'eka."
+  },
+  {
+    "en": "He is our entertainment minister at school.",
+    "ref": "Niwe arikukurira eby'okushemeza abantu omu eishomero ryaitu.",
+    "pred": "Niwe minisita w'okushemeza aha eishomero."
+  },
+  {
+    "en": "This place is too cold.",
+    "ref": "Omwanya ogu nigufuka oburengye.",
+    "pred": "Omwanya ogu niguba nkye."
+  },
+  {
+    "en": "Motorcyclists are not allowed to use the new bridge.",
+    "ref": "Abavugi b'amapiki tibarikwikirizibwa kukoresa orutindo orusya.",
+    "pred": "Abavugi ba pikipiki tibarikwikirizibwa kukoresa orutindo orusya."
+  },
+  {
+    "en": "The fear of God is the beginning of wisdom.",
+    "ref": "Okutiina Ruhanga nibwo butandikiro bw'obwengye.",
+    "pred": "Okutiina Ruhanga n'okutandika obwengye."
+  },
+  {
+    "en": "The police set him free as they could not find enough evidence against him.",
+    "ref": "Poriisi ekamurekura ahabw'okuburwa obuhame burikumara bw'okworeka ngu n'enkozi ya bibi.",
+    "pred": "Poriisi ekamurekura ahabwokuba tibarabuzire obujurizi oburikumara."
+  },
+  {
+    "en": "Our gatekeeper sleeps during the day so that he can remain awake throughout the night.",
+    "ref": "Omurinzi wa eeti waitu naagwejegyera nyomushana okwenda kuguma ariteekire nyekiro",
+    "pred": "Omugurusi waitu naaraara omu eizooba kugira ngu aine obwire burikumara omu kiro."
+  },
+  {
+    "en": "The parents announced that their daughter was missing.",
+    "ref": "Abazaire bakarangirira ku muhara waaba abuzire",
+    "pred": "Abazaire bakarangirira ngu muhara waabo akaba atariho."
+  },
+  {
+    "en": "She laughs at me whenever I stammer.",
+    "ref": "Ku ndikugamba oburimi ansekyerera.",
+    "pred": "Naanyuza buri ninyebeza."
+  },
+  {
+    "en": "I clearly remember the way to your home.",
+    "ref": "Niinyijuka gye omuhanda gurikuza owaawe.",
+    "pred": "Ninyebuuza oku orikurabura aha ka yaawe."
+  },
+  {
+    "en": "She will not be part of the athletics competitions because she is injured.",
+    "ref": "Tarikwija kwetaba omu mizaano y'okwiruka ahabwokuba aine obuhuta.",
+    "pred": "Tarikwija kuba omu mpaka z'okwiruka ahabwokuba aine obuhuta."
+  },
+  {
+    "en": "He promised to give us a bonus if we bought from him the next time.",
+    "ref": "Akaturaganisa kutuha akasiimo ku turaagakye kugura omu duuka ye ogundi murundi.",
+    "pred": "Akaraganisa kuteekaho ekitongore ky'okubanza twaheza kugura aha mukono ogundi."
+  },
+  {
+    "en": "My mother told me to share my birthday cake with my friends.",
+    "ref": "Maama akangamire ku mbagana omugaati gw'amazaarwe gangye n'abanywani bangye.",
+    "pred": "Maama akantugira ngu nashagika n'abanywani bangye omu keeki y'okujaguza emyaka yangye."
+  },
+  {
+    "en": "Oil is the country's largest export.",
+    "ref": "Oiro niyo erikukirayo okutaahiza ihanga erikuguzibwa seeri-mayanja.",
+    "pred": "Amajuta nigwo gurikukirayo obwingi omu by'obushubuzi."
+  },
+  {
+    "en": "We saw them harvesting maize.",
+    "ref": "Tukabareeba barikushaaruura ebicoori",
+    "pred": "Tukareeba nibasharuura ebicoori."
+  },
+  {
+    "en": "The authorities are looking for two young men who robbed a supermarket.",
+    "ref": "Aby'obushoboorozi nibahhiga bundi nuuma abastigazi enkwata-buta abaayeyereire akatare k'omu nju",
+    "pred": "Ab'obushoborozi bariyo nibaronda abashaija babiri ababaire nibashuma eitaabuuro."
+  },
+  {
+    "en": "My niece was appointed as a director of the firm.",
+    "ref": "Mwihwa wangyeatoorainwe kukurira faamu",
+    "pred": "Muhara wangye akatunga omurimo gw'okwebembera ekitongore."
+  },
+  {
+    "en": "He has taken the cows for grazing.",
+    "ref": "Yaaseetura ente.",
+    "pred": "Yaataho ente kuguruka."
+  },
+  {
+    "en": "What do you want to talk about?",
+    "ref": "Nooyenda kugamba ahari ki?",
+    "pred": "Nooyenda kugamba ki?"
+  },
+  {
+    "en": "The two rival officials suspended their campaigns.",
+    "ref": "Ababaire nibahakahakana babiri bakangyezayo za kampiini zaabo",
+    "pred": "Abakungu babiri abarikuhakanisa bakemerezayo ehururu zaabo."
+  },
+  {
+    "en": "The team won three games in the league.",
+    "ref": "Tiimu ekahangura emizaano eshatu omu mpaka",
+    "pred": "Tiimu ekasinga emizaano eshatu omu riigi."
+  },
+  {
+    "en": "When we realized that the girl was not well, we took her to the hospital.",
+    "ref": "Ku twakimanyire ngu omwishiki taine magara marungi,tukamwirukanguza omu irwariro",
+    "pred": "Ku twakimanya ngu omwishiki t'arikuba gye, tukatwara omu irwariro."
+  },
+  {
+    "en": "Some students were expelled from school because of being indiscipline.",
+    "ref": "Abeegi abamwe bakabingwa omu eishomero ahabw'okugira emicwe mibi.",
+    "pred": "Abeegi abamwe bakabingwa omu ishomero ahabw'obutashemeza."
+  },
+  {
+    "en": "He bought for his mother a silver bracelet.",
+    "ref": "Akagurira nyina akagoye k'okwehundisa akazirwe omu feeza.",
+    "pred": "Akagura nyina ekirooto ky'orunaku."
+  },
+  {
+    "en": "The cloth is one meter wide.",
+    "ref": "Omwenda gwangye nigupima mita emwe omu buringwa.",
+    "pred": "Ekitooma kiri kiri miteezi emwe."
+  },
+  {
+    "en": "She likes eating rice with chicken.",
+    "ref": "Nakuunda okurya omuceeri hamwe na enkoko.",
+    "pred": "Nakunda kurya omuceeri n'ensiri."
+  },
+  {
+    "en": "Everyone thought that his idea would work but it did not.",
+    "ref": "Buri omwe akaba nateekateeka ngu ekiteekateeko kye nikiza kukora kwonka tikirakozire.",
+    "pred": "Buri omwe akaba naateekateeka ngu ekiteekateeko kye nikiza kukora kwonka tikirikukora."
+  },
+  {
+    "en": "He used to be a clever boy in his primary school.",
+    "ref": "Akaba atuura ari omwana w'obwengye omu eishomero rye rya purayimare.",
+    "pred": "Akaba ari omwojo mukuru omu ishomero rya puraimare."
+  },
+  {
+    "en": "What threads do tailors use?",
+    "ref": "Ababaziira emyenda bakoresa huuzi ki?",
+    "pred": "Abashorobazi nibakoresa obunyakare ki?"
+  },
+  {
+    "en": "He dug a deep hole.",
+    "ref": "Akatimba ekiina kiringwa.",
+    "pred": "Akata omushekye gw'ahaiguru."
+  },
+  {
+    "en": "New Zealand has won the rugby world cup five times in a row.",
+    "ref": "New Zealand esingire ekikopo ky'empaka z'okubaka okwabashaija emyaka etaano ekuratiine.",
+    "pred": "New Zealand eihanga rya Oryemba eyiire empaka z'omupiira gw'ensangya emirundi etaano omu rukumi rwona."
+  },
+  {
+    "en": "Uganda has never qualified for the World Cup finals.",
+    "ref": "Yuganda tekarabagamu okuza ahampaka eza ahamuheru ez'ekikopo eky'ensi yoona.",
+    "pred": "Uganda tihaine obu yaabaire neekora aha mpaka z'ensi yoona."
+  },
+  {
+    "en": "Most people retire at the age of sixty five.",
+    "ref": "Abantu abingi bahuumura emirimo haabo biine emyaka makumi mukaaga na etaano.",
+    "pred": "Abantu abingi nibahuumura aha myaka y'emyaka makumi mukaaga n'etaano."
+  },
+  {
+    "en": "He joined the health club this year.",
+    "ref": "Akeeyunga akakibiina ky'okutunguura eby'amagara omwaka ogu.",
+    "pred": "Akaza omu kiraabu y'eby'amagara omwaka ogu."
+  },
+  {
+    "en": "He has gone for a meeting in Ethiopia.",
+    "ref": "Yaaza omu rukiiko omuri Ethiopia.",
+    "pred": "Yaaza omu rukiiko omuri Ethiopia."
+  },
+  {
+    "en": "You have a strong woman.",
+    "ref": "Oine omukazi enkwata-mata.",
+    "pred": "Oine omukazi orikumara."
+  },
+  {
+    "en": "Her wife is a nurse.",
+    "ref": "Omukazi we ni omushaho.",
+    "pred": "Omukazi we n'omushaho."
+  },
+  {
+    "en": "He earns less than ten million Ugandan shillings.",
+    "ref": "Naashashurwa empiiha ziri ahansi y'obukaikuru ikumi bw'eshiringi ya Yuganda.",
+    "pred": "Naakora shiringi y'omu Uganda omu kicweka ikumi."
+  },
+  {
+    "en": "Tell your father the truth.",
+    "ref": "Gambira sho amazima.",
+    "pred": "Shoborora ishe ebyabuzaare."
+  },
+  {
+    "en": "What is the name of the teacher that you want to see?",
+    "ref": "Eiziina ry'omwegyesa ou orikwenda kureeba ni riiha?",
+    "pred": "Eiziina ry'omwegyesa orikwenda kureeba ni riiha?"
+  },
+  {
+    "en": "The High Court has dismissed the murder case against me.",
+    "ref": "Kooti enkuru yaabinga omushango gw'obwisi ogwabaire guntairweho.",
+    "pred": "Kooti enkuru, ekashazamu omushango gw'obwisi ogu."
+  },
+  {
+    "en": "He beats his wife every night.",
+    "ref": "Aniha omukazi we eibara kiro.",
+    "pred": "Naateera omukazi we buri kiro."
+  },
+  {
+    "en": "The fashion industry is starting to thrive again.",
+    "ref": "Eby'eby'afaashoni biriyo nibigaruza akatwe.",
+    "pred": "Eby'okujwara ebikozirweho, bingiire nibikurakurana."
+  },
+  {
+    "en": "The two leaders held a meeting to discuss the development of their regions.",
+    "ref": "Abeebembezi bombi bakagira orukiiko rw'okuhanuura aha by'entunguuka y'ebicweka byabo.",
+    "pred": "Abeebembezi babiri bakagira orukiiko kugamba aha ntunguuka y'oburugwa bwaabo."
+  },
+  {
+    "en": "Misdiagnosis is common in health centers in rural areas.",
+    "ref": "Okuragurira endwara zitari zo kukanyire omumarwariro g'omubyaro.",
+    "pred": "Okukwata kubi omu marwariro omu byaro, nikukira kubaho."
+  },
+  {
+    "en": "She is a friend to my mother.",
+    "ref": "Ni munwani wa maawe.",
+    "pred": "Ni munywani wa maama wangye."
+  },
+  {
+    "en": "That candidate was disqualified for bribing voters.",
+    "ref": "Nyamwesimbi akaihwa omu karuuru ahabw'okugura abateezi b'akaruru.",
+    "pred": "Owaabaire ayesimbireho akabingwa ahabw'okuguriirira abateezi b'akaruuru."
+  },
+  {
+    "en": "He came in third place with thirty votes.",
+    "ref": "Akazira omu mwanya gwa kashatu n'oburuuru makumi ashatu",
+    "pred": "Akahika omu mwanya gwa kashatu na makumi ashatu."
+  },
+  {
+    "en": "She was riding the bicycle while I was running.",
+    "ref": "Akaba akwise naavuga egaaro obwo nyowe ndikwiruka.",
+    "pred": "Nkaba nayejumbira aha egaari obu ndikugyenda."
+  },
+  {
+    "en": "We have seen worse things this year.",
+    "ref": "Tureebire ebintu bibi ogu mwaka nangwa n'ebirikukira ahari eki.",
+    "pred": "Tureebire ebintu bingi ebyabaire birikukira obwahati omwaka ogu."
+  },
+  {
+    "en": "What do you have to say about this land matter?",
+    "ref": "Okaagamba ki aha nshonga y'eitaka eri.",
+    "pred": "Noyeho ki aha nshonga y'eitaka eki?"
+  },
+  {
+    "en": "Besides coronavirus, there are other diseases in the community.",
+    "ref": "Oyihireho corona,hariho endwara ezindi omu bantu.",
+    "pred": "Oyihireho Korona, harimu endwara ezindi omu kyanga."
+  },
+  {
+    "en": "Can one self-test for coronavirus from home?",
+    "ref": "Omuntu naabaasa kwekyebera korona omuka?",
+    "pred": "Omuntu naabaasa kweka kwerinda akakooko ka korona omuka?"
+  },
+  {
+    "en": "In the recently concluded Olympic games, Uganda was the third in Africa.",
+    "ref": "Omu mizaana ya orimpiki ehwire,Yuganda etungire omwanya gw'akashatu omuri Afirika.",
+    "pred": "Omu mpaka za orimpikisi ezahwireho, Uganda niyo yabaire ari omukicweka kya kashatu omuri Afirika."
+  },
+  {
+    "en": "One of the Ugandans did not qualify for the Olympics because he was underweight.",
+    "ref": "Omunyauganda omwe tarabasize kwikirizibwa kwetaba omu mpaka za orimpiki ahabw'okureemeera kukye.",
+    "pred": "Omwe aha banyauganda t'arabiremu kwejumba omu mpaka za orimpiki ahabwokuba akaba atari aha kihango."
+  },
+  {
+    "en": "Most primary school teachers are not satisfied with their salaries.",
+    "ref": "Abeegyesa bingi ba puriimare tibamazirwe n'emishaara yaabo.",
+    "pred": "Abegyesa ba puraimare abaingi tibashemereirwe emishaara yaabo."
+  },
+  {
+    "en": "There has been an increase in the number of defilement and rape cases.",
+    "ref": "Habiireho okweyongyera omu mibare y'okutoroboza n'okuhamba.",
+    "pred": "Omubaro gw'abashaija abarikuhamba abakazi gw'eyongyeire."
+  },
+  {
+    "en": "A number of people died on the boat cruise in two thousand eighteen.",
+    "ref": "Abantu bingi bakafeera aha ryato baarikurambura omu gw'enkumi ibiri ikumi na munaana.",
+    "pred": "Abantu baingi bakaitwa aha kushohora kw'omwika omu mwaka gw'enkumi ibiri ikumi na munaana."
+  },
+  {
+    "en": "It has been reported that appointed ministers do not want to attend parliament sittings.",
+    "ref": "Kigambirwe ngu ba minisita abatoriinwe tibarikwenda kuza mu nkiko za ishengyero.",
+    "pred": "Habaireho okuhamya ngu ba minisita abarikuragiirwa tibarikwenda kubaho omu nkiiko ya ishengyero."
+  },
+  {
+    "en": "Some health workers are very rude to their patients.",
+    "ref": "Abashaho abamwe nibagambira kubi abarwire baabo.",
+    "pred": "Abashaho abamwe nibahakana abarwaire baabo."
+  },
+  {
+    "en": "Developed countries have good medical facilities.",
+    "ref": "Amahanga agakurakuriine giine amarwariro marungi.",
+    "pred": "Amahanga agakurebeka gaine eby'okuragurirwa eby'omubiri."
+  },
+  {
+    "en": "Our bodies are the temple of God.",
+    "ref": "Emibiri yaitu ni hekaaru ya Ruhanga.",
+    "pred": "Omubiri gwaitu n'omwanya gwa Ruhanga."
+  },
+  {
+    "en": "He has very many rich friends.",
+    "ref": "Ayine abanywani bingi abagaiga.",
+    "pred": "Aine abanywani baingi abagaiga."
+  },
+  {
+    "en": "When some people die, their property is presided over by their relatives.",
+    "ref": "Abantu abamwe ku barikufa,ebintu byabo bitwarwa abanyabuzaare.",
+    "pred": "Abantu abamwe ku barikufa, ebintu byabo nibiragurirwa abanyabuzaare baabo."
+  },
+  {
+    "en": "The judge's decision did not please him.",
+    "ref": "Okusharamu kw'omuramuzi tikuramushemiize.",
+    "pred": "Okusharaho kwa omuramuzi tikuramukunda."
+  },
+  {
+    "en": "More petrol stations have been opened up on different roads in Uganda.",
+    "ref": "Amatundiro g'amajuta giigwirweho aha nguuto zitari zimwe omu Uganda.",
+    "pred": "Amataagi g'omutindo gw'okutunga amajuta agandi giguzirwe aha nguudo ezitari zimwe omu Uganda."
+  },
+  {
+    "en": "Uganda has received vaccine donations from other countries.",
+    "ref": "Uganda etungire  obuyambi bw'omubazi gw'okugyema kuruga omu mahanga agandi.",
+    "pred": "Uganda etungire obuyambi bw'okusirika kuruga omu mahanga agandi."
+  },
+  {
+    "en": "How many politicians were voted as Members Of Parliament this year?",
+    "ref": "Abaateeriirwe oburuuru nk'abanyishengyero omwaka ogu ni bangahi?",
+    "pred": "Ab'eby'obutegyeki abarikuteerwa akaruuru nk'abany'eishengyero omwaka ogu nibangahi?"
+  },
+  {
+    "en": "What are some of the diseases that can affect both animals and human beings?",
+    "ref": "Ni ndwara  ki aha zimwe ezirikukwata abantu n'enyamiishwa?",
+    "pred": "Endwara ezimwe ezirikubaasa kureeta oburemeezi omu bantu n'amatungo niziiha?"
+  },
+  {
+    "en": "My brother was shocked by the electricity.",
+    "ref": "Murumuna wangye akateerwa  amashanyarazi.",
+    "pred": "Murumuna wangye akatangirirwa amashanyarazi."
+  },
+  {
+    "en": "My father was the head of the science department at my former school.",
+    "ref": "Tata niwe abiire naakurira idara rya sayansi aha ishomero eri mbiire ndimu.",
+    "pred": "Taata akaba ari omwebembezi w'ekitongore ky'ebya sayansi aha ishomero eri."
+  },
+  {
+    "en": "Her son will be joining high school next year.",
+    "ref": "Omutabani nayija kuza omu siniya omwaka ogurikwija.",
+    "pred": "Omutabani naija kuba ari omu siniya ey'omwaka ogurikwija."
+  },
+  {
+    "en": "She burnt all the clothes and pictures of her late husband.",
+    "ref": "Akoosya emyenda yoona n'ebishushani by'omushaija we owa fiire.",
+    "pred": "Akacwera emyenda n'ebishushani by'omushaija we owafiire."
+  },
+  {
+    "en": "She accidentally cut her finger while she was peeling.",
+    "ref": "Akeeshara akakumu atakigyenderiire obu yaabiire naahaata.",
+    "pred": "Akateera omukono gwe omu bwijwire obu arikushara."
+  },
+  {
+    "en": "He has not eaten food for two days now.",
+    "ref": "Yaamara ebiro bibiri atiine ki ariire.",
+    "pred": "Atiire ebiro bibiri ataine ebyokurya."
+  },
+  {
+    "en": "A number of children have grown up without fathers.",
+    "ref": "Abaana bingi bakuzire batiine ba ishe.",
+    "pred": "Abaana baingi bataahire bataine bataata."
+  },
+  {
+    "en": "Why was oxygen used to treat coronavirus patients?",
+    "ref": "Ahabwenki okisigyeni yakoresiibwe kuragurira abarwire ba korona?",
+    "pred": "Ahabwenki omwika gw'okwitsya gubaire gukoresibwa okuragurira abarwaire ba korona?"
+  },
+  {
+    "en": "He said ill words to his wife.",
+    "ref": "Akagamba ebigambo bibi aha muhara.",
+    "pred": "Akagambira omukazi we ebirikushoboorora."
+  },
+  {
+    "en": "How are basketball points counted?",
+    "ref": "Obubonero bwa basiketi booro nibubarwa buta?",
+    "pred": "Obubonero bwa basiketi boona nibukwata bata?"
+  },
+  {
+    "en": "When is the next Champions League?",
+    "ref": "Kyampiyoni riigi erikukurataho ni eya ryari?",
+    "pred": "Empaka z'ekikopo ky'ensi yoona ezirikukurataho niziza kubaho ryari?"
+  },
+  {
+    "en": "The number of prisoners in this prison has increased.",
+    "ref": "Omubare gw'abasibe omu kihome eki gweyongyeire.",
+    "pred": "Omuhendo gw'abasibe omu kihome eki gweyongyeire."
+  },
+  {
+    "en": "He lost his sight when he was still a baby.",
+    "ref": "Akahuma akiri omwereere.",
+    "pred": "Akagwa amaisho obu yaaba ari omwana."
+  }
+]
